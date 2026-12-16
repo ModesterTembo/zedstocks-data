@@ -1,5 +1,117 @@
 {
-  "last_updated": "16 Dec 2026, 02:41 CAT",
-  "stocks": [],
-  "corporate_actions": []
+  "last_updated": "16 Dec 2026, 21:59 CAT",
+  "stocks": [
+    {
+      "ticker": "ZNCO",
+      "name": "Zanaco",
+      "sector": "Banking",
+      "price_zmw": 6.45,
+      "change_percent": 2.38,
+      "dividend_yield": "6.8%",
+      "summary": "Zanaco (ZNCO) is listed on the Lusaka Securities Exchange under the Banking sector.",
+      "latest_news": "Latest LuSE daily reference price: ZMW 6.45."
+    },
+    {
+      "ticker": "ATEL",
+      "name": "Airtel Networks Zambia",
+      "sector": "Telecoms",
+      "price_zmw": 42.0,
+      "change_percent": 0.0,
+      "dividend_yield": "8.1%",
+      "summary": "Airtel Networks Zambia (ATEL) is listed on the Lusaka Securities Exchange under the Telecoms sector.",
+      "latest_news": "Latest LuSE daily reference price: ZMW 42.00."
+    },
+    {
+      "ticker": "CECZ",
+      "name": "Copperbelt Energy Corporation",
+      "sector": "Energy",
+      "price_zmw": 18.5,
+      "change_percent": 3.12,
+      "dividend_yield": "7.4%",
+      "summary": "Copperbelt Energy Corporation (CECZ) is listed on the Lusaka Securities Exchange under the Energy sector.",
+      "latest_news": "Latest LuSE daily reference price: ZMW 18.50."
+    },
+    {
+      "ticker": "ZMBF",
+      "name": "Zambeef Products",
+      "sector": "Agriculture & Retail",
+      "price_zmw": 2.15,
+      "change_percent": -1.38,
+      "dividend_yield": "2.5%",
+      "summary": "Zambeef Products (ZMBF) is listed on the Lusaka Securities Exchange under the Agriculture & Retail sector.",
+      "latest_news": "Latest LuSE daily reference price: ZMW 2.15."
+    },
+    {
+      "ticker": "SCBL",
+      "name": "Standard Chartered Zambia",
+      "sector": "Banking",
+      "price_zmw": 3.1,
+      "change_percent": 1.64,
+      "dividend_yield": "9.2%",
+      "summary": "Standard Chartered Zambia (SCBL) is listed on the Lusaka Securities Exchange under the Banking sector.",
+      "latest_news": "Latest LuSE daily reference price: ZMW 3.10."
+    },
+    {
+      "ticker": "ZSUG",
+      "name": "Zambia Sugar Plc",
+      "sector": "Agriculture & Consumer",
+      "price_zmw": 35.0,
+      "change_percent": 1.45,
+      "dividend_yield": "6.5%",
+      "summary": "Zambia Sugar Plc (ZSUG) is listed on the Lusaka Securities Exchange under the Agriculture & Consumer sector.",
+      "latest_news": "Latest LuSE daily reference price: ZMW 35.00."
+    },
+    {
+      "ticker": "ZABR",
+      "name": "Zambian Breweries",
+      "sector": "Consumer Goods",
+      "price_zmw": 7.8,
+      "change_percent": 0.65,
+      "dividend_yield": "4.1%",
+      "summary": "Zambian Breweries (ZABR) is listed on the Lusaka Securities Exchange under the Consumer Goods sector.",
+      "latest_news": "Latest LuSE daily reference price: ZMW 7.80."
+    },
+    {
+      "ticker": "BATA",
+      "name": "Bata Shoe Company Zambia",
+      "sector": "Retail",
+      "price_zmw": 4.5,
+      "change_percent": 0.0,
+      "dividend_yield": "5.0%",
+      "summary": "Bata Shoe Company Zambia (BATA) is listed on the Lusaka Securities Exchange under the Retail sector.",
+      "latest_news": "Latest LuSE daily reference price: ZMW 4.50."
+    },
+    {
+      "ticker": "PUMA",
+      "name": "Puma Energy Zambia",
+      "sector": "Energy",
+      "price_zmw": 5.2,
+      "change_percent": 0.95,
+      "dividend_yield": "5.8%",
+      "summary": "Puma Energy Zambia (PUMA) is listed on the Lusaka Securities Exchange under the Energy sector.",
+      "latest_news": "Latest LuSE daily reference price: ZMW 5.20."
+    }
+  ],
+  "corporate_actions": [
+    {
+      "id": "div_zsug_default",
+      "ticker": "ZSUG",
+      "company_name": "Zambia Sugar Plc",
+      "type": "DIVIDEND",
+      "title": "Final Dividend Declaration Notice",
+      "summary": "Zambia Sugar declared a final dividend payout. Hold shares before the ex-dividend date to qualify.",
+      "key_date": "LuSE SENS Dividend Archive",
+      "pdf_url": "https://www.luse.co.zm/sens-category/dividends/"
+    },
+    {
+      "id": "ipo_luse_default",
+      "ticker": "LuSE",
+      "company_name": "New Listings & IPO Watch",
+      "type": "IPO",
+      "title": "Latest Prospectus & Public Offer Notices",
+      "summary": "Check official LuSE SENS announcements for upcoming public share offers and new listings.",
+      "key_date": "LuSE SENS Feed",
+      "pdf_url": "https://www.luse.co.zm/stock-exchange-news/"
+    }
+  ]
 }
