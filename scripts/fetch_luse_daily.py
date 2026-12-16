@@ -51,15 +51,18 @@ def scrape_rendered_luse():
         browser = p.chromium.launch(headless=True)
         page = browser.new_page()
 
-        # 1. Load LuSE homepage and wait for JS ticker bar to render
-        page.goto(BASE_SITE + "/", wait_until="networkidle", timeout=45000)
-        page.wait_for_timeout(4000)
-        rendered_text += " " + page.inner_text("body")
+        # 1. Load LuSE homepage quickly and give JS ticker bar 5 seconds to render
+        try:
+            page.goto(BASE_SITE + "/", wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(5000)
+            rendered_text += " " + page.inner_text("body")
+        except Exception as e:
+            print(f"Homepage load note: {e}")
 
         # 2. Load SENS News & Dividends page for latest notices
         try:
-            page.goto(BASE_SITE + "/stock-exchange-news/", wait_until="networkidle", timeout=45000)
-            page.wait_for_timeout(2000)
+            page.goto(BASE_SITE + "/stock-exchange-news/", wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(3000)
             for a in page.query_selector_all("a[href]"):
                 title = (a.inner_text() or "").strip()
                 href = a.get_attribute("href") or ""
@@ -71,6 +74,7 @@ def scrape_rendered_luse():
         browser.close()
 
     return rendered_text, sens_links
+
 
 def main():
     cat_tz = datetime.timezone(datetime.timedelta(hours=2))
