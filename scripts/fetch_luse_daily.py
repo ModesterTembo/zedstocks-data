@@ -2,11 +2,7 @@ import datetime
 import json
 import os
 import re
-import requests
-
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
-}
+from playwright.sync_api import sync_playwright
 
 BASE_SITE = "https://www." + "luse.co.zm"
 
@@ -37,10 +33,6 @@ COMPANY_INFO = {
     "ZSUG": ("Zambia Sugar Plc", "Agriculture & Consumer"),
 }
 
-def clean_html(raw_html):
-    text = re.sub(r"<[^>]+>", " ", raw_html or "")
-    return re.sub(r"\s+", " ", text).strip()
-
 def load_previous_prices():
     if not os.path.exists("daily_market.json"):
         return {}
@@ -51,35 +43,52 @@ def load_previous_prices():
     except Exception:
         return {}
 
-def fetch_live_prices():
+def scrape_rendered_luse():
+    rendered_text = ""
+    sens_links = []
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+
+        # 1. Load LuSE homepage and wait for JS ticker bar to render
+        page.goto(BASE_SITE + "/", wait_until="networkidle", timeout=45000)
+        page.wait_for_timeout(4000)
+        rendered_text += " " + page.inner_text("body")
+
+        # 2. Load SENS News & Dividends page for latest notices
+        try:
+            page.goto(BASE_SITE + "/stock-exchange-news/", wait_until="networkidle", timeout=45000)
+            page.wait_for_timeout(2000)
+            for a in page.query_selector_all("a[href]"):
+                title = (a.inner_text() or "").strip()
+                href = a.get_attribute("href") or ""
+                if len(title) > 12 and ("sens" in href.lower() or "dividend" in title.lower() or "offer" in title.lower() or "notice" in title.lower()):
+                    sens_links.append((title, href))
+        except Exception as e:
+            print(f"SENS page warning: {e}")
+
+        browser.close()
+
+    return rendered_text, sens_links
+
+def main():
+    cat_tz = datetime.timezone(datetime.timedelta(hours=2))
+    now_cat = datetime.datetime.now(cat_tz).strftime("%d %b %Y, %H:%M CAT")
+    today_label = datetime.datetime.now(cat_tz).strftime("%d %b")
+
     previous = load_previous_prices()
-    scraped_corpus = ""
+    rendered_text, sens_links = scrape_rendered_luse()
 
-    try:
-        resp = requests.get(BASE_SITE + "/", headers=HEADERS, timeout=20)
-        if resp.status_code == 200:
-            scraped_corpus += " " + clean_html(resp.text)
-    except Exception as e:
-        print(f"Homepage fetch warning: {e}")
-
-    posts = []
-    try:
-        api_url = BASE_SITE + "/wp-json/wp/v2/posts?per_page=15"
-        resp = requests.get(api_url, headers=HEADERS, timeout=20)
-        if resp.status_code == 200:
-            posts = resp.json()
-            for post in posts:
-                scraped_corpus += " " + clean_html(post.get("content", {}).get("rendered", ""))
-    except Exception as e:
-        print(f"WP posts fetch warning: {e}")
-
+    # Match "TICKER PRICE CHANGE" from rendered ticker bar (e.g., "CECZ 13.28 +0.72")
     live_matches = {}
-    for m in re.finditer(r"\b([A-Z]{4})\s+([0-9]+\.[0-9]{2})\s+([+-]?[0-9]+\.[0-9]{2})\b", scraped_corpus):
+    for m in re.finditer(r"\b([A-Z]{4})\s+([0-9]+\.[0-9]{2})\s+([+-]?[0-9]+\.[0-9]{2})\b", rendered_text):
         tkr = m.group(1)
         if tkr not in {"ZMWK", "HTTP", "HTML", "LUSE", "SENS"}:
             live_matches[tkr] = (float(m.group(2)), float(m.group(3)))
 
-    today_label = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2))).strftime("%d %b")
+    print(f"Extracted {len(live_matches)} live tickers from rendered LuSE page: {live_matches}")
+
     all_tickers = sorted(set(COMPANY_INFO.keys()) | set(live_matches.keys()) | set(previous.keys()))
     stocks = []
 
@@ -97,7 +106,7 @@ def fetch_live_prices():
             price = float(prev_stock.get("price_zmw", 0.0))
             chg_pct = float(prev_stock.get("change_percent", 0.0))
             status_note = (
-                f"Last recorded price: ZMW {price:.2f}"
+                f"Last recorded LuSE price: ZMW {price:.2f}"
                 if price > 0
                 else "Awaiting next LuSE trade session"
             )
@@ -121,49 +130,28 @@ def fetch_live_prices():
             "history": history,
         })
 
-    return stocks, posts
-
-def build_corporate_actions(posts):
+    # Deduplicate SENS notices
+    seen_urls = set()
     actions = []
-    for post in posts:
-        title = clean_html(post.get("title", {}).get("rendered", ""))
-        excerpt = clean_html(post.get("excerpt", {}).get("rendered", ""))
-        link = post.get("link", BASE_SITE + "/stock-exchange-news/")
-        date_str = post.get("date", "")[:10]
-
+    for title, href in sens_links:
+        if href in seen_urls:
+            continue
+        seen_urls.add(href)
         upper_title = title.upper()
-        detected_ticker = "LuSE"
-        for t in COMPANY_INFO:
-            if t in upper_title:
-                detected_ticker = t
-                break
-
-        action_type = (
-            "IPO"
-            if any(k in upper_title for k in ("IPO", "LISTING", "PROSPECTUS", "OFFER"))
-            else "DIVIDEND"
-        )
-
+        detected_ticker = next((t for t in COMPANY_INFO if t in upper_title), "LuSE")
+        action_type = "IPO" if any(k in upper_title for k in ("IPO", "LISTING", "PROSPECTUS", "OFFER")) else "DIVIDEND"
         actions.append({
-            "id": str(post.get("id", link)),
+            "id": href,
             "ticker": detected_ticker,
             "company_name": COMPANY_INFO.get(detected_ticker, ("Lusaka Securities Exchange",))[0],
             "type": action_type,
             "title": title,
-            "summary": excerpt[:160] + ("..." if len(excerpt) > 160 else "")
-            if excerpt
-            else "Official LuSE SENS announcement. Tap to read full notice.",
-            "key_date": f"Published: {date_str}",
-            "pdf_url": link,
+            "summary": "Official LuSE SENS announcement. Tap to open full notice.",
+            "key_date": f"Synced {today_label}",
+            "pdf_url": href if href.startswith("http") else BASE_SITE + href,
         })
-    return actions
-
-def main():
-    cat_tz = datetime.timezone(datetime.timedelta(hours=2))
-    now_cat = datetime.datetime.now(cat_tz).strftime("%d %b %Y, %H:%M CAT")
-
-    stocks, posts = fetch_live_prices()
-    actions = build_corporate_actions(posts)
+        if len(actions) >= 12:
+            break
 
     output = {
         "last_updated": now_cat,
@@ -173,7 +161,6 @@ def main():
 
     with open("daily_market.json", "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2)
-    print(f"Synced {len(stocks)} stocks with history at {now_cat}")
 
 if __name__ == "__main__":
     main()
