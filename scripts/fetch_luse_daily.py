@@ -4,6 +4,7 @@ import os
 import requests
 
 API_KEY = os.environ.get("EODHD_API_KEY", "").strip()
+EOD_BASE = "https://eodhd." + "com/api/eod/"
 
 COMPANY_INFO = {
     "AECI": ("AECI Mining Explosives", "Industrial & Mining Supply"),
@@ -43,13 +44,14 @@ def load_previous():
 
 
 def fetch_eod_history(ticker):
-    url = f"https://eodhd.com{ticker}.LUSE"
+    url = f"{EOD_BASE}{ticker}.LUSE"
     resp = requests.get(
         url,
         params={"api_token": API_KEY, "fmt": "json", "period": "d"},
         timeout=15,
     )
     if resp.status_code != 200:
+        print(f"HTTP {resp.status_code} for {ticker}: {resp.text[:120]}")
         return []
     rows = resp.json()
     if not isinstance(rows, list):
@@ -105,7 +107,7 @@ def main():
             "history": history,
         })
 
-    print(f"Synced {synced} / {len(COMPANY_INFO)} tickers with real 30-day history")
+    print(f"Synced {synced} / {len(COMPANY_INFO)} tickers with 30-day history")
     with open("daily_market.json", "w", encoding="utf-8") as f:
         json.dump(
             {
