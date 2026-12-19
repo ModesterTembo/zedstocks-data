@@ -1,5 +1,5 @@
 {
-  "last_updated": "19 Dec 2026, 05:23 CAT",
+  "last_updated": "19 Dec 2026, 05:26 CAT",
   "stocks": [
     {
       "ticker": "AECI",
@@ -13,7 +13,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 99.0
+          "price": 99.0,
+          "open": 99.0,
+          "high": 99.0,
+          "low": 99.0,
+          "close": 99.0
         }
       ]
     },
@@ -29,7 +33,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 222.0
+          "price": 222.0,
+          "open": 222.0,
+          "high": 222.0,
+          "low": 222.0,
+          "close": 222.0
         }
       ]
     },
@@ -45,7 +53,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 18.74
+          "price": 18.74,
+          "open": 18.74,
+          "high": 18.74,
+          "low": 18.74,
+          "close": 18.74
         }
       ]
     },
@@ -61,7 +73,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 15.98
+          "price": 15.98,
+          "open": 15.98,
+          "high": 15.98,
+          "low": 15.98,
+          "close": 15.98
         }
       ]
     },
@@ -77,7 +93,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 2.07
+          "price": 2.07,
+          "open": 2.07,
+          "high": 2.07,
+          "low": 2.07,
+          "close": 2.07
         }
       ]
     },
@@ -93,7 +113,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 13.84
+          "price": 13.84,
+          "open": 13.84,
+          "high": 13.84,
+          "low": 13.84,
+          "close": 13.84
         }
       ]
     },
@@ -109,7 +133,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 47.0
+          "price": 47.0,
+          "open": 47.0,
+          "high": 47.0,
+          "low": 47.0,
+          "close": 47.0
         }
       ]
     },
@@ -125,7 +153,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 27.15
+          "price": 27.15,
+          "open": 27.15,
+          "high": 27.15,
+          "low": 27.15,
+          "close": 27.15
         }
       ]
     },
@@ -163,7 +195,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 0.36
+          "price": 0.36,
+          "open": 0.36,
+          "high": 0.36,
+          "low": 0.36,
+          "close": 0.36
         }
       ]
     },
@@ -179,7 +215,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 1.81
+          "price": 1.81,
+          "open": 1.81,
+          "high": 1.81,
+          "low": 1.81,
+          "close": 1.81
         }
       ]
     },
@@ -206,7 +246,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 2.6
+          "price": 2.6,
+          "open": 2.6,
+          "high": 2.6,
+          "low": 2.6,
+          "close": 2.6
         }
       ]
     },
@@ -222,7 +266,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 4.62
+          "price": 4.62,
+          "open": 4.62,
+          "high": 4.62,
+          "low": 4.62,
+          "close": 4.62
         }
       ]
     },
@@ -238,7 +286,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 5.89
+          "price": 5.89,
+          "open": 5.89,
+          "high": 5.89,
+          "low": 5.89,
+          "close": 5.89
         }
       ]
     },
@@ -265,7 +317,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 1.16
+          "price": 1.16,
+          "open": 1.16,
+          "high": 1.16,
+          "low": 1.16,
+          "close": 1.16
         }
       ]
     },
@@ -281,7 +337,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 350.0
+          "price": 350.0,
+          "open": 350.0,
+          "high": 350.0,
+          "low": 350.0,
+          "close": 350.0
         }
       ]
     },
@@ -297,7 +357,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 7.8
+          "price": 7.8,
+          "open": 7.8,
+          "high": 7.8,
+          "low": 7.8,
+          "close": 7.8
         }
       ]
     },
@@ -313,7 +377,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 150.0
+          "price": 150.0,
+          "open": 150.0,
+          "high": 150.0,
+          "low": 150.0,
+          "close": 150.0
         }
       ]
     },
@@ -329,7 +397,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 1.6
+          "price": 1.6,
+          "open": 1.6,
+          "high": 1.6,
+          "low": 1.6,
+          "close": 1.6
         }
       ]
     },
@@ -345,7 +417,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 8.93
+          "price": 8.93,
+          "open": 8.93,
+          "high": 8.93,
+          "low": 8.93,
+          "close": 8.93
         }
       ]
     },
@@ -361,7 +437,11 @@
       "history": [
         {
           "date": "19 Dec",
-          "price": 62.8
+          "price": 62.8,
+          "open": 62.8,
+          "high": 62.8,
+          "low": 62.8,
+          "close": 62.8
         }
       ]
     }
