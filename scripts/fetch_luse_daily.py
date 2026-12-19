@@ -33,6 +33,7 @@ COMPANY_INFO = {
     "ZSUG": ("Zambia Sugar Plc", "Agriculture & Consumer"),
 }
 
+
 def load_previous_prices():
     if not os.path.exists("daily_market.json"):
         return {}
@@ -43,37 +44,84 @@ def load_previous_prices():
     except Exception:
         return {}
 
+
 def scrape_rendered_luse():
-    rendered_text = ""
+    chunks = []
+    api_hits = []
     sens_links = []
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+        )
+        page = context.new_page()
 
-        # 1. Load LuSE homepage quickly and give JS ticker bar 5 seconds to render
+        def on_response(resp):
+            try:
+                ctype = resp.headers.get("content-type", "").lower()
+                if resp.status == 200 and ("json" in ctype or "text" in ctype):
+                    body = resp.text()
+                    if any(t in body for t in ("CECZ", "CHIL", "CCAF", "ZNCO")):
+                        api_hits.append((resp.url, body[:1200]))
+                        chunks.append(body)
+            except Exception:
+                pass
+
+        page.on("response", on_response)
+
         try:
-            page.goto(BASE_SITE + "/", wait_until="domcontentloaded", timeout=30000)
-            page.wait_for_timeout(5000)
-            rendered_text += " " + page.inner_text("body")
+            page.goto(BASE_SITE + "/", wait_until="domcontentloaded", timeout=35000)
+            page.wait_for_timeout(8000)
+            chunks.append(page.inner_text("body"))
+            chunks.append(page.content())
+            for frame in page.frames:
+                try:
+                    chunks.append(frame.inner_text("body"))
+                except Exception:
+                    pass
         except Exception as e:
             print(f"Homepage load note: {e}")
 
-        # 2. Load SENS News & Dividends page for latest notices
         try:
             page.goto(BASE_SITE + "/stock-exchange-news/", wait_until="domcontentloaded", timeout=30000)
             page.wait_for_timeout(3000)
             for a in page.query_selector_all("a[href]"):
                 title = (a.inner_text() or "").strip()
                 href = a.get_attribute("href") or ""
-                if len(title) > 12 and ("sens" in href.lower() or "dividend" in title.lower() or "offer" in title.lower() or "notice" in title.lower()):
+                if len(title) > 12 and any(
+                    k in (href + " " + title).lower()
+                    for k in ("sens", "dividend", "offer", "notice", "cautionary")
+                ):
                     sens_links.append((title, href))
         except Exception as e:
             print(f"SENS page warning: {e}")
 
         browser.close()
 
-    return rendered_text, sens_links
+    return "\n".join(chunks), api_hits, sens_links
+
+
+def extract_live_prices(raw_text):
+    flat = re.sub(r"<[^>]+>", " ", raw_text)
+    flat = re.sub(r"\s+", " ", flat)
+    matches = {}
+
+    for ticker in COMPANY_INFO:
+        for m in re.finditer(rf"\b{ticker}\b", flat):
+            window = flat[m.start() : m.start() + 55]
+            p_match = re.search(
+                rf"\b{ticker}\b[^0-9]{{0,18}}?([0-9]+(?:\.[0-9]{{1,2}})?)(?:\s+([+-]?[0-9]+(?:\.[0-9]{{1,2}})?))?",
+                window,
+            )
+            if p_match:
+                price = float(p_match.group(1))
+                chg = float(p_match.group(2)) if p_match.group(2) is not None else 0.0
+                if price > 0:
+                    matches[ticker] = (price, chg)
+                    print(f"MATCH {ticker}: price={price}, chg={chg} | raw='{window}'")
+                    break
+    return matches
 
 
 def main():
@@ -82,16 +130,14 @@ def main():
     today_label = datetime.datetime.now(cat_tz).strftime("%d %b")
 
     previous = load_previous_prices()
-    rendered_text, sens_links = scrape_rendered_luse()
+    rendered_text, api_hits, sens_links = scrape_rendered_luse()
 
-    # Match "TICKER PRICE CHANGE" from rendered ticker bar (e.g., "CECZ 13.28 +0.72")
-    live_matches = {}
-    for m in re.finditer(r"\b([A-Z]{4})\s+([0-9]+\.[0-9]{2})\s+([+-]?[0-9]+\.[0-9]{2})\b", rendered_text):
-        tkr = m.group(1)
-        if tkr not in {"ZMWK", "HTTP", "HTML", "LUSE", "SENS"}:
-            live_matches[tkr] = (float(m.group(2)), float(m.group(3)))
+    print(f"Network responses containing tickers: {len(api_hits)}")
+    for url, sample in api_hits[:3]:
+        print(f"NET {url} -> {sample[:220]}")
 
-    print(f"Extracted {len(live_matches)} live tickers from rendered LuSE page: {live_matches}")
+    live_matches = extract_live_prices(rendered_text)
+    print(f"Total live tickers matched: {len(live_matches)}")
 
     all_tickers = sorted(set(COMPANY_INFO.keys()) | set(live_matches.keys()) | set(previous.keys()))
     stocks = []
@@ -134,7 +180,6 @@ def main():
             "history": history,
         })
 
-    # Deduplicate SENS notices
     seen_urls = set()
     actions = []
     for title, href in sens_links:
@@ -143,7 +188,11 @@ def main():
         seen_urls.add(href)
         upper_title = title.upper()
         detected_ticker = next((t for t in COMPANY_INFO if t in upper_title), "LuSE")
-        action_type = "IPO" if any(k in upper_title for k in ("IPO", "LISTING", "PROSPECTUS", "OFFER")) else "DIVIDEND"
+        action_type = (
+            "IPO"
+            if any(k in upper_title for k in ("IPO", "LISTING", "PROSPECTUS", "OFFER"))
+            else "DIVIDEND"
+        )
         actions.append({
             "id": href,
             "ticker": detected_ticker,
@@ -165,6 +214,7 @@ def main():
 
     with open("daily_market.json", "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2)
+
 
 if __name__ == "__main__":
     main()
