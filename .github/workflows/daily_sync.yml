@@ -1,36 +1,10 @@
 name: Sync Daily LuSE Data
 
 on:
-  schedule:
-    - cron: '30 10 * * 1-5'
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 jobs:
-  update-luse-feed:
+  placeholder:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Install scraper dependencies
-        run: pip install requests
-
-      - name: Run LuSE scraper
-        env:
-          EODHD_API_KEY: ${{ secrets.EODHD_API_KEY }}
-        run: python scripts/fetch_luse_daily.py
-
-      - name: Commit updated daily_market.json
-        run: |
-          git config user.name "ZedStocks Bot"
-          git config user.email "bot@zedstocks.zm"
-          git add daily_market.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update daily LuSE market feed"
-          git push
+      - run: echo "Updated locally from Mac via sync_luse.py"
