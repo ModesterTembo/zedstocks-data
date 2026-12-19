@@ -1,124 +1,370 @@
-import datetime
-import json
-import os
-import requests
-
-API_KEY = os.environ.get("EODHD_API_KEY", "").strip()
-EOD_BASE = "https://eodhd." + "com/api/eod/"
-
-COMPANY_INFO = {
-    "AECI": ("AECI Mining Explosives", "Industrial & Mining Supply"),
-    "ATEL": ("Airtel Networks Zambia", "Telecoms"),
-    "BATA": ("Zambia Bata Shoe Company", "Retail & Manufacturing"),
-    "BATZ": ("British American Tobacco Zambia", "Consumer Goods"),
-    "CCAF": ("CEC Africa Investments", "Energy & Investments"),
-    "CECZ": ("Copperbelt Energy Corporation", "Energy"),
-    "CHIL": ("Chilanga Cement (Lafarge)", "Construction & Materials"),
-    "DCZM": ("Dot Com Zambia", "Technology & Logistics"),
-    "FQMZ": ("First Quantum Minerals (ZDR)", "Mining"),
-    "IZWE": ("Izwe Loans Zambia", "Financial Services"),
-    "KLRE": ("KLRE (LuSE Listed)", "Real Estate & Investments"),
-    "MAFS": ("Madison Financial Services", "Insurance & Finance"),
-    "MFIN": ("Metal Fabricators of Zambia", "Manufacturing"),
-    "NATB": ("National Breweries", "Consumer Goods"),
-    "PMDZ": ("Pamodzi Hotels", "Hospitality"),
-    "PUMA": ("Puma Energy Zambia", "Energy & Fuel"),
-    "REIZ": ("Real Estate Investments Zambia", "Real Estate"),
-    "SCBL": ("Standard Chartered Zambia", "Banking"),
-    "SHOP": ("Shoprite Holdings (ZDR)", "Retail"),
-    "ZABR": ("Zambian Breweries", "Consumer Goods"),
-    "ZCCM": ("ZCCM Investments Holdings", "Mining & Investments"),
-    "ZMBF": ("Zambeef Products", "Agriculture & Retail"),
-    "ZNCO": ("Zanaco", "Banking"),
-    "ZSUG": ("Zambia Sugar Plc", "Agriculture & Consumer"),
+{
+  "last_updated": "19 Dec 2026, 05:20 CAT",
+  "stocks": [
+    {
+      "ticker": "AECI",
+      "name": "AECI Mining Explosives",
+      "sector": "Industrial & Mining Supply",
+      "price_zmw": 99.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "AECI Mining Explosives (AECI) is listed on the Lusaka Securities Exchange in the Industrial & Mining Supply sector.",
+      "latest_news": "Live LuSE ticker: ZMW 99.00 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 99.0
+        }
+      ]
+    },
+    {
+      "ticker": "ATEL",
+      "name": "Airtel Networks Zambia",
+      "sector": "Telecoms",
+      "price_zmw": 222.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Airtel Networks Zambia (ATEL) is listed on the Lusaka Securities Exchange in the Telecoms sector.",
+      "latest_news": "Live LuSE ticker: ZMW 222.00 (+0.01)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 222.0
+        }
+      ]
+    },
+    {
+      "ticker": "BATA",
+      "name": "Zambia Bata Shoe Company",
+      "sector": "Retail & Manufacturing",
+      "price_zmw": 18.74,
+      "change_percent": -0.05,
+      "dividend_yield": "See SENS",
+      "summary": "Zambia Bata Shoe Company (BATA) is listed on the Lusaka Securities Exchange in the Retail & Manufacturing sector.",
+      "latest_news": "Live LuSE ticker: ZMW 18.74 (-0.01)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 18.74
+        }
+      ]
+    },
+    {
+      "ticker": "BATZ",
+      "name": "British American Tobacco Zambia",
+      "sector": "Consumer Goods",
+      "price_zmw": 15.98,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "British American Tobacco Zambia (BATZ) is listed on the Lusaka Securities Exchange in the Consumer Goods sector.",
+      "latest_news": "Live LuSE ticker: ZMW 15.98 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 15.98
+        }
+      ]
+    },
+    {
+      "ticker": "CCAF",
+      "name": "CEC Africa Investments",
+      "sector": "Energy & Investments",
+      "price_zmw": 2.07,
+      "change_percent": 15.64,
+      "dividend_yield": "See SENS",
+      "summary": "CEC Africa Investments (CCAF) is listed on the Lusaka Securities Exchange in the Energy & Investments sector.",
+      "latest_news": "Live LuSE ticker: ZMW 2.07 (+0.28)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 2.07
+        }
+      ]
+    },
+    {
+      "ticker": "CECZ",
+      "name": "Copperbelt Energy Corporation",
+      "sector": "Energy",
+      "price_zmw": 13.84,
+      "change_percent": 1.54,
+      "dividend_yield": "See SENS",
+      "summary": "Copperbelt Energy Corporation (CECZ) is listed on the Lusaka Securities Exchange in the Energy sector.",
+      "latest_news": "Live LuSE ticker: ZMW 13.84 (+0.21)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 13.84
+        }
+      ]
+    },
+    {
+      "ticker": "CHIL",
+      "name": "Chilanga Cement (Lafarge)",
+      "sector": "Construction & Materials",
+      "price_zmw": 47.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Chilanga Cement (Lafarge) (CHIL) is listed on the Lusaka Securities Exchange in the Construction & Materials sector.",
+      "latest_news": "Live LuSE ticker: ZMW 47.00 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 47.0
+        }
+      ]
+    },
+    {
+      "ticker": "DCZM",
+      "name": "Dot Com Zambia",
+      "sector": "Technology & Logistics",
+      "price_zmw": 27.15,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Dot Com Zambia (DCZM) is listed on the Lusaka Securities Exchange in the Technology & Logistics sector.",
+      "latest_news": "Live LuSE ticker: ZMW 27.15 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 27.15
+        }
+      ]
+    },
+    {
+      "ticker": "FQMZ",
+      "name": "First Quantum Minerals (ZDR)",
+      "sector": "Mining",
+      "price_zmw": 0.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "First Quantum Minerals (ZDR) (FQMZ) is listed on the Lusaka Securities Exchange in the Mining sector.",
+      "latest_news": "Awaiting next LuSE trade session",
+      "history": []
+    },
+    {
+      "ticker": "IZWE",
+      "name": "Izwe Loans Zambia",
+      "sector": "Financial Services",
+      "price_zmw": 0.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Izwe Loans Zambia (IZWE) is listed on the Lusaka Securities Exchange in the Financial Services sector.",
+      "latest_news": "Awaiting next LuSE trade session",
+      "history": []
+    },
+    {
+      "ticker": "KLRE",
+      "name": "KLRE (LuSE Listed)",
+      "sector": "Real Estate & Investments",
+      "price_zmw": 0.36,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "KLRE (LuSE Listed) (KLRE) is listed on the Lusaka Securities Exchange in the Real Estate & Investments sector.",
+      "latest_news": "Live LuSE ticker: ZMW 0.36 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 0.36
+        }
+      ]
+    },
+    {
+      "ticker": "MAFS",
+      "name": "Madison Financial Services",
+      "sector": "Insurance & Finance",
+      "price_zmw": 1.81,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Madison Financial Services (MAFS) is listed on the Lusaka Securities Exchange in the Insurance & Finance sector.",
+      "latest_news": "Live LuSE ticker: ZMW 1.81 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 1.81
+        }
+      ]
+    },
+    {
+      "ticker": "MFIN",
+      "name": "Metal Fabricators of Zambia",
+      "sector": "Manufacturing",
+      "price_zmw": 0.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Metal Fabricators of Zambia (MFIN) is listed on the Lusaka Securities Exchange in the Manufacturing sector.",
+      "latest_news": "Awaiting next LuSE trade session",
+      "history": []
+    },
+    {
+      "ticker": "NATB",
+      "name": "National Breweries",
+      "sector": "Consumer Goods",
+      "price_zmw": 2.6,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "National Breweries (NATB) is listed on the Lusaka Securities Exchange in the Consumer Goods sector.",
+      "latest_news": "Live LuSE ticker: ZMW 2.60 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 2.6
+        }
+      ]
+    },
+    {
+      "ticker": "PMDZ",
+      "name": "Pamodzi Hotels",
+      "sector": "Hospitality",
+      "price_zmw": 4.62,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Pamodzi Hotels (PMDZ) is listed on the Lusaka Securities Exchange in the Hospitality sector.",
+      "latest_news": "Live LuSE ticker: ZMW 4.62 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 4.62
+        }
+      ]
+    },
+    {
+      "ticker": "PUMA",
+      "name": "Puma Energy Zambia",
+      "sector": "Energy & Fuel",
+      "price_zmw": 5.89,
+      "change_percent": 0.17,
+      "dividend_yield": "See SENS",
+      "summary": "Puma Energy Zambia (PUMA) is listed on the Lusaka Securities Exchange in the Energy & Fuel sector.",
+      "latest_news": "Live LuSE ticker: ZMW 5.89 (+0.01)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 5.89
+        }
+      ]
+    },
+    {
+      "ticker": "REIZ",
+      "name": "Real Estate Investments Zambia",
+      "sector": "Real Estate",
+      "price_zmw": 0.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Real Estate Investments Zambia (REIZ) is listed on the Lusaka Securities Exchange in the Real Estate sector.",
+      "latest_news": "Awaiting next LuSE trade session",
+      "history": []
+    },
+    {
+      "ticker": "SCBL",
+      "name": "Standard Chartered Zambia",
+      "sector": "Banking",
+      "price_zmw": 1.16,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Standard Chartered Zambia (SCBL) is listed on the Lusaka Securities Exchange in the Banking sector.",
+      "latest_news": "Live LuSE ticker: ZMW 1.16 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 1.16
+        }
+      ]
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shoprite Holdings (ZDR)",
+      "sector": "Retail",
+      "price_zmw": 350.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Shoprite Holdings (ZDR) (SHOP) is listed on the Lusaka Securities Exchange in the Retail sector.",
+      "latest_news": "Live LuSE ticker: ZMW 350.00 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 350.0
+        }
+      ]
+    },
+    {
+      "ticker": "ZABR",
+      "name": "Zambian Breweries",
+      "sector": "Consumer Goods",
+      "price_zmw": 7.8,
+      "change_percent": -2.38,
+      "dividend_yield": "See SENS",
+      "summary": "Zambian Breweries (ZABR) is listed on the Lusaka Securities Exchange in the Consumer Goods sector.",
+      "latest_news": "Live LuSE ticker: ZMW 7.80 (-0.19)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 7.8
+        }
+      ]
+    },
+    {
+      "ticker": "ZCCM",
+      "name": "ZCCM Investments Holdings",
+      "sector": "Mining & Investments",
+      "price_zmw": 150.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "ZCCM Investments Holdings (ZCCM) is listed on the Lusaka Securities Exchange in the Mining & Investments sector.",
+      "latest_news": "Live LuSE ticker: ZMW 150.00 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 150.0
+        }
+      ]
+    },
+    {
+      "ticker": "ZMBF",
+      "name": "Zambeef Products",
+      "sector": "Agriculture & Retail",
+      "price_zmw": 1.6,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Zambeef Products (ZMBF) is listed on the Lusaka Securities Exchange in the Agriculture & Retail sector.",
+      "latest_news": "Live LuSE ticker: ZMW 1.60 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 1.6
+        }
+      ]
+    },
+    {
+      "ticker": "ZNCO",
+      "name": "Zanaco",
+      "sector": "Banking",
+      "price_zmw": 8.93,
+      "change_percent": -0.67,
+      "dividend_yield": "See SENS",
+      "summary": "Zanaco (ZNCO) is listed on the Lusaka Securities Exchange in the Banking sector.",
+      "latest_news": "Live LuSE ticker: ZMW 8.93 (-0.06)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 8.93
+        }
+      ]
+    },
+    {
+      "ticker": "ZSUG",
+      "name": "Zambia Sugar Plc",
+      "sector": "Agriculture & Consumer",
+      "price_zmw": 62.8,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Zambia Sugar Plc (ZSUG) is listed on the Lusaka Securities Exchange in the Agriculture & Consumer sector.",
+      "latest_news": "Live LuSE ticker: ZMW 62.80 (+0.00)",
+      "history": [
+        {
+          "date": "19 Dec",
+          "price": 62.8
+        }
+      ]
+    }
+  ],
+  "corporate_actions": []
 }
-
-
-def load_previous():
-    if not os.path.exists("daily_market.json"):
-        return {}, []
-    with open("daily_market.json", "r", encoding="utf-8") as f:
-        data = json.load(f)
-    prev_stocks = {s["ticker"]: s for s in data.get("stocks", [])}
-    return prev_stocks, data.get("corporate_actions", [])
-
-
-def fetch_eod_history(ticker):
-    url = f"{EOD_BASE}{ticker}.LUSE"
-    resp = requests.get(
-        url,
-        params={"api_token": API_KEY, "fmt": "json", "period": "d"},
-        timeout=15,
-    )
-    if resp.status_code != 200:
-        print(f"HTTP {resp.status_code} for {ticker}")
-        return []
-    rows = resp.json()
-    if not isinstance(rows, list):
-        return []
-    return rows[-30:]
-
-
-def main():
-    if not API_KEY:
-        raise RuntimeError("Missing EODHD_API_KEY secret in GitHub Actions.")
-
-    cat_tz = datetime.timezone(datetime.timedelta(hours=2))
-    now_cat = datetime.datetime.now(cat_tz).strftime("%d %b %Y, %H:%M CAT")
-    previous, prev_actions = load_previous()
-    stocks = []
-    synced = 0
-
-    for ticker, (name, sector) in sorted(COMPANY_INFO.items()):
-        prev_stock = previous.get(ticker, {})
-        rows = fetch_eod_history(ticker)
-
-        if rows:
-            synced += 1
-            latest = rows[-1]
-            price = float(latest.get("close", 0.0))
-            prev_close = float(rows[-2].get("close", price)) if len(rows) >= 2 else price
-            chg_pct = round(((price - prev_close) / prev_close) * 100, 2) if prev_close > 0 else 0.0
-            history = [
-                {"date": r["date"][5:], "price": float(r["close"])}
-                for r in rows
-                if r.get("close") is not None
-            ]
-            status_note = f"EOD close ({latest['date']}): ZMW {price:.2f}"
-        else:
-            price = float(prev_stock.get("price_zmw", 0.0))
-            chg_pct = float(prev_stock.get("change_percent", 0.0))
-            history = list(prev_stock.get("history", []))
-            status_note = (
-                f"Last recorded price: ZMW {price:.2f}"
-                if price > 0
-                else "Awaiting next LuSE trade session"
-            )
-
-        stocks.append({
-            "ticker": ticker,
-            "name": name,
-            "sector": sector,
-            "price_zmw": price,
-            "change_percent": chg_pct,
-            "dividend_yield": prev_stock.get("dividend_yield", "See SENS"),
-            "summary": f"{name} ({ticker}) is listed on the Lusaka Securities Exchange in the {sector} sector.",
-            "latest_news": status_note,
-            "history": history,
-        })
-
-    print(f"Synced {synced} / {len(COMPANY_INFO)} tickers with 30-day history")
-    with open("daily_market.json", "w", encoding="utf-8") as f:
-        json.dump(
-            {
-                "last_updated": now_cat,
-                "stocks": stocks,
-                "corporate_actions": prev_actions,
-            },
-            f,
-            indent=2,
-        )
-
-
-if __name__ == "__main__":
-    main()
