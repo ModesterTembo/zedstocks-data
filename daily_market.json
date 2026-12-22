@@ -1,5 +1,11 @@
 {
-  "last_updated": "19 Dec 2026, 05:26 CAT",
+  "last_updated": "23 Dec 2026, 00:43 CAT",
+  "lasi": {
+    "date": "",
+    "value": "25,180.13",
+    "change": "+327.77",
+    "percent": "+1.32"
+  },
   "stocks": [
     {
       "ticker": "AECI",
@@ -13,6 +19,14 @@
       "history": [
         {
           "date": "19 Dec",
+          "price": 99.0,
+          "open": 99.0,
+          "high": 99.0,
+          "low": 99.0,
+          "close": 99.0
+        },
+        {
+          "date": "23 Dec",
           "price": 99.0,
           "open": 99.0,
           "high": 99.0,
@@ -38,6 +52,14 @@
           "high": 222.0,
           "low": 222.0,
           "close": 222.0
+        },
+        {
+          "date": "23 Dec",
+          "price": 222.0,
+          "open": 222.0,
+          "high": 222.0,
+          "low": 222.0,
+          "close": 222.0
         }
       ]
     },
@@ -53,6 +75,14 @@
       "history": [
         {
           "date": "19 Dec",
+          "price": 18.74,
+          "open": 18.74,
+          "high": 18.74,
+          "low": 18.74,
+          "close": 18.74
+        },
+        {
+          "date": "23 Dec",
           "price": 18.74,
           "open": 18.74,
           "high": 18.74,
@@ -78,6 +108,14 @@
           "high": 15.98,
           "low": 15.98,
           "close": 15.98
+        },
+        {
+          "date": "23 Dec",
+          "price": 15.98,
+          "open": 15.98,
+          "high": 15.98,
+          "low": 15.98,
+          "close": 15.98
         }
       ]
     },
@@ -93,6 +131,14 @@
       "history": [
         {
           "date": "19 Dec",
+          "price": 2.07,
+          "open": 2.07,
+          "high": 2.07,
+          "low": 2.07,
+          "close": 2.07
+        },
+        {
+          "date": "23 Dec",
           "price": 2.07,
           "open": 2.07,
           "high": 2.07,
@@ -118,6 +164,14 @@
           "high": 13.84,
           "low": 13.84,
           "close": 13.84
+        },
+        {
+          "date": "23 Dec",
+          "price": 13.84,
+          "open": 13.84,
+          "high": 13.84,
+          "low": 13.84,
+          "close": 13.84
         }
       ]
     },
@@ -138,6 +192,14 @@
           "high": 47.0,
           "low": 47.0,
           "close": 47.0
+        },
+        {
+          "date": "23 Dec",
+          "price": 47.0,
+          "open": 47.0,
+          "high": 47.0,
+          "low": 47.0,
+          "close": 47.0
         }
       ]
     },
@@ -153,6 +215,14 @@
       "history": [
         {
           "date": "19 Dec",
+          "price": 27.15,
+          "open": 27.15,
+          "high": 27.15,
+          "low": 27.15,
+          "close": 27.15
+        },
+        {
+          "date": "23 Dec",
           "price": 27.15,
           "open": 27.15,
           "high": 27.15,
@@ -200,6 +270,14 @@
           "high": 0.36,
           "low": 0.36,
           "close": 0.36
+        },
+        {
+          "date": "23 Dec",
+          "price": 0.36,
+          "open": 0.36,
+          "high": 0.36,
+          "low": 0.36,
+          "close": 0.36
         }
       ]
     },
@@ -220,19 +298,16 @@
           "high": 1.81,
           "low": 1.81,
           "close": 1.81
+        },
+        {
+          "date": "23 Dec",
+          "price": 1.81,
+          "open": 1.81,
+          "high": 1.81,
+          "low": 1.81,
+          "close": 1.81
         }
       ]
-    },
-    {
-      "ticker": "MFIN",
-      "name": "Metal Fabricators of Zambia",
-      "sector": "Manufacturing",
-      "price_zmw": 0.0,
-      "change_percent": 0.0,
-      "dividend_yield": "See SENS",
-      "summary": "Metal Fabricators of Zambia (MFIN) is listed on the Lusaka Securities Exchange in the Manufacturing sector.",
-      "latest_news": "Awaiting next LuSE trade session",
-      "history": []
     },
     {
       "ticker": "NATB",
@@ -251,8 +326,27 @@
           "high": 2.6,
           "low": 2.6,
           "close": 2.6
+        },
+        {
+          "date": "23 Dec",
+          "price": 2.6,
+          "open": 2.6,
+          "high": 2.6,
+          "low": 2.6,
+          "close": 2.6
         }
       ]
+    },
+    {
+      "ticker": "OSKP",
+      "name": "Oskp Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 0.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Oskp Plc (OSKP) is listed on the Lusaka Securities Exchange in the LuSE Listed sector.",
+      "latest_news": "Awaiting next LuSE trade session",
+      "history": []
     },
     {
       "ticker": "PMDZ",
@@ -266,6 +360,14 @@
       "history": [
         {
           "date": "19 Dec",
+          "price": 4.62,
+          "open": 4.62,
+          "high": 4.62,
+          "low": 4.62,
+          "close": 4.62
+        },
+        {
+          "date": "23 Dec",
           "price": 4.62,
           "open": 4.62,
           "high": 4.62,
@@ -291,17 +393,25 @@
           "high": 5.89,
           "low": 5.89,
           "close": 5.89
+        },
+        {
+          "date": "23 Dec",
+          "price": 5.89,
+          "open": 5.89,
+          "high": 5.89,
+          "low": 5.89,
+          "close": 5.89
         }
       ]
     },
     {
-      "ticker": "REIZ",
-      "name": "Real Estate Investments Zambia",
+      "ticker": "REIZUSD",
+      "name": "Real Estate Investments Zambia (USD)",
       "sector": "Real Estate",
       "price_zmw": 0.0,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Real Estate Investments Zambia (REIZ) is listed on the Lusaka Securities Exchange in the Real Estate sector.",
+      "summary": "Real Estate Investments Zambia (USD) (REIZUSD) is listed on the Lusaka Securities Exchange in the Real Estate sector.",
       "latest_news": "Awaiting next LuSE trade session",
       "history": []
     },
@@ -317,6 +427,14 @@
       "history": [
         {
           "date": "19 Dec",
+          "price": 1.16,
+          "open": 1.16,
+          "high": 1.16,
+          "low": 1.16,
+          "close": 1.16
+        },
+        {
+          "date": "23 Dec",
           "price": 1.16,
           "open": 1.16,
           "high": 1.16,
@@ -342,6 +460,14 @@
           "high": 350.0,
           "low": 350.0,
           "close": 350.0
+        },
+        {
+          "date": "23 Dec",
+          "price": 350.0,
+          "open": 350.0,
+          "high": 350.0,
+          "low": 350.0,
+          "close": 350.0
         }
       ]
     },
@@ -362,28 +488,49 @@
           "high": 7.8,
           "low": 7.8,
           "close": 7.8
+        },
+        {
+          "date": "23 Dec",
+          "price": 7.8,
+          "open": 7.8,
+          "high": 7.8,
+          "low": 7.8,
+          "close": 7.8
         }
       ]
     },
     {
-      "ticker": "ZCCM",
-      "name": "ZCCM Investments Holdings",
-      "sector": "Mining & Investments",
-      "price_zmw": 150.0,
+      "ticker": "ZAMBIA RE",
+      "name": "Zambia Reinsurance Plc",
+      "sector": "Insurance & Finance",
+      "price_zmw": 0.0,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "ZCCM Investments Holdings (ZCCM) is listed on the Lusaka Securities Exchange in the Mining & Investments sector.",
-      "latest_news": "Last recorded LuSE price: ZMW 150.00",
-      "history": [
-        {
-          "date": "19 Dec",
-          "price": 150.0,
-          "open": 150.0,
-          "high": 150.0,
-          "low": 150.0,
-          "close": 150.0
-        }
-      ]
+      "summary": "Zambia Reinsurance Plc (ZAMBIA RE) is listed on the Lusaka Securities Exchange in the Insurance & Finance sector.",
+      "latest_news": "Awaiting next LuSE trade session",
+      "history": []
+    },
+    {
+      "ticker": "ZCCM-IH",
+      "name": "ZCCM Investments Holdings",
+      "sector": "Mining & Investments",
+      "price_zmw": 0.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "ZCCM Investments Holdings (ZCCM-IH) is listed on the Lusaka Securities Exchange in the Mining & Investments sector.",
+      "latest_news": "Awaiting next LuSE trade session",
+      "history": []
+    },
+    {
+      "ticker": "ZFCO",
+      "name": "ZAFFICO Plc",
+      "sector": "Forestry & Agriculture",
+      "price_zmw": 0.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "ZAFFICO Plc (ZFCO) is listed on the Lusaka Securities Exchange in the Forestry & Agriculture sector.",
+      "latest_news": "Awaiting next LuSE trade session",
+      "history": []
     },
     {
       "ticker": "ZMBF",
@@ -402,8 +549,27 @@
           "high": 1.6,
           "low": 1.6,
           "close": 1.6
+        },
+        {
+          "date": "23 Dec",
+          "price": 1.6,
+          "open": 1.6,
+          "high": 1.6,
+          "low": 1.6,
+          "close": 1.6
         }
       ]
+    },
+    {
+      "ticker": "ZMFA",
+      "name": "Metal Fabricators of Zambia (ZAMEFA)",
+      "sector": "Manufacturing",
+      "price_zmw": 0.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "summary": "Metal Fabricators of Zambia (ZAMEFA) (ZMFA) is listed on the Lusaka Securities Exchange in the Manufacturing sector.",
+      "latest_news": "Awaiting next LuSE trade session",
+      "history": []
     },
     {
       "ticker": "ZNCO",
@@ -417,6 +583,14 @@
       "history": [
         {
           "date": "19 Dec",
+          "price": 8.93,
+          "open": 8.93,
+          "high": 8.93,
+          "low": 8.93,
+          "close": 8.93
+        },
+        {
+          "date": "23 Dec",
           "price": 8.93,
           "open": 8.93,
           "high": 8.93,
@@ -437,6 +611,14 @@
       "history": [
         {
           "date": "19 Dec",
+          "price": 62.8,
+          "open": 62.8,
+          "high": 62.8,
+          "low": 62.8,
+          "close": 62.8
+        },
+        {
+          "date": "23 Dec",
           "price": 62.8,
           "open": 62.8,
           "high": 62.8,
