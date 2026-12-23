@@ -1,12 +1,10 @@
 {
-  "last_updated": "23 Dec 2026, 20:51 CAT",
+  "last_updated": "23 Dec 2026, 22:45 CAT",
   "lasi": {
-    "date": "23/12/2026",
-    "value": "25153.28",
-    "change": "-26.85",
-    "percent": "-0.11",
-    "volume": "319,826",
-    "value_traded": "2,292,815.87"
+    "date": "",
+    "value": "25,153.28",
+    "change": "0.00",
+    "percent": "-0.11"
   },
   "stocks": [
     {
@@ -16,8 +14,10 @@
       "price_zmw": 99.0,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "AECI Mining Explosives (AECI) is listed on the Lusaka Securities Exchange in the Industrial & Mining Supply sector.",
-      "latest_news": "Live LuSE ticker: ZMW 99.00 (+0.00)",
+      "market_cap": "ZMW 2.02B",
+      "volume": "46 shares (5 trades)",
+      "summary": "AECI Mining Explosives (formerly AEL Zambia) manufactures and supplies commercial explosives, initiating systems, and blasting services to Zambia's Copperbelt and North-Western mining houses.",
+      "latest_news": "Close: ZMW 99.00 \u2022 Vol: 46 shares \u2022 Value: ZMW 4,458.00 \u2022 ISIN: ZM0000000284",
       "history": [
         {
           "date": "23 Dec",
@@ -33,19 +33,21 @@
       "ticker": "ATEL",
       "name": "Airtel Networks Zambia",
       "sector": "Telecoms",
-      "price_zmw": 221.91,
+      "price_zmw": 221.92,
       "change_percent": 0.26,
       "dividend_yield": "See SENS",
-      "summary": "Airtel Networks Zambia (ATEL) is listed on the Lusaka Securities Exchange in the Telecoms sector.",
-      "latest_news": "Live LuSE ticker: ZMW 221.91 (+0.57)",
+      "market_cap": "ZMW 23.08B",
+      "volume": "1,346 shares (54 trades)",
+      "summary": "Airtel Networks Zambia Plc is one of Zambia's largest mobile telecommunications and mobile money (Airtel Money) operators across all ten provinces.",
+      "latest_news": "Close: ZMW 221.92 \u2022 Vol: 1,346 shares \u2022 Value: ZMW 297,672.45 \u2022 ISIN: ZM0000000342",
       "history": [
         {
           "date": "23 Dec",
-          "price": 221.91,
+          "price": 221.92,
           "open": 222.0,
           "high": 222.0,
           "low": 221.34,
-          "close": 221.91
+          "close": 221.92
         }
       ]
     },
@@ -56,8 +58,10 @@
       "price_zmw": 18.74,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Zambia Bata Shoe Company (BATA) is listed on the Lusaka Securities Exchange in the Retail & Manufacturing sector.",
-      "latest_news": "Live LuSE ticker: ZMW 18.74 (+0.00)",
+      "market_cap": "ZMW 1.43B",
+      "volume": "405 shares (46 trades)",
+      "summary": "Zambia Bata Shoe Company Plc manufactures and retails footwear and leather products across Zambia through its nationwide retail store network.",
+      "latest_news": "Close: ZMW 18.74 \u2022 Vol: 405 shares \u2022 Value: ZMW 7,585.64 \u2022 ISIN: ZM0000000102",
       "history": [
         {
           "date": "23 Dec",
@@ -76,8 +80,10 @@
       "price_zmw": 15.98,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "British American Tobacco Zambia (BATZ) is listed on the Lusaka Securities Exchange in the Consumer Goods sector.",
-      "latest_news": "Live LuSE ticker: ZMW 15.98 (+0.00)",
+      "market_cap": "ZMW 3.40B",
+      "volume": "604 shares (36 trades)",
+      "summary": "British American Tobacco Zambia Plc manufactures, imports, and distributes tobacco products across Zambia from its Lusaka operations.",
+      "latest_news": "Close: ZMW 15.98 \u2022 Vol: 604 shares \u2022 Value: ZMW 9,651.59 \u2022 ISIN: ZM0000000029",
       "history": [
         {
           "date": "23 Dec",
@@ -90,34 +96,16 @@
       ]
     },
     {
-      "ticker": "CCAF",
-      "name": "CEC Africa Investments",
-      "sector": "Energy & Investments",
-      "price_zmw": 3.23,
-      "change_percent": 19.19,
-      "dividend_yield": "See SENS",
-      "summary": "CEC Africa Investments (CCAF) is listed on the Lusaka Securities Exchange in the Energy & Investments sector.",
-      "latest_news": "Live LuSE ticker: ZMW 3.23 (+0.52)",
-      "history": [
-        {
-          "date": "23 Dec",
-          "price": 3.23,
-          "open": 2.07,
-          "high": 3.23,
-          "low": 2.07,
-          "close": 3.23
-        }
-      ]
-    },
-    {
       "ticker": "CECZ",
       "name": "Copperbelt Energy Corporation",
       "sector": "Energy",
       "price_zmw": 14.01,
       "change_percent": 0.21,
       "dividend_yield": "See SENS",
-      "summary": "Copperbelt Energy Corporation (CECZ) is listed on the Lusaka Securities Exchange in the Energy sector.",
-      "latest_news": "Live LuSE ticker: ZMW 14.01 (+0.03)",
+      "market_cap": "ZMW 22.77B",
+      "volume": "69,983 shares (269 trades)",
+      "summary": "Copperbelt Energy Corporation Plc (CEC) is an independent power transmission, generation, and distribution company supplying Zambia's Copperbelt mines and DRC interconnectors.",
+      "latest_news": "Close: ZMW 14.01 \u2022 Vol: 69,983 shares \u2022 Value: ZMW 983,749.94 \u2022 ISIN: ZM0000000136",
       "history": [
         {
           "date": "23 Dec",
@@ -136,8 +124,10 @@
       "price_zmw": 58.0,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Chilanga Cement (Lafarge) (CHIL) is listed on the Lusaka Securities Exchange in the Construction & Materials sector.",
-      "latest_news": "Live LuSE ticker: ZMW 58.00 (+0.00)",
+      "market_cap": "ZMW 11.60B",
+      "volume": "472 shares (42 trades)",
+      "summary": "Chilanga Cement Plc is Zambia's leading cement and building materials producer with integrated plants in Chilanga (Lusaka) and Ndola.",
+      "latest_news": "Close: ZMW 58.00 \u2022 Vol: 472 shares \u2022 Value: ZMW 27,678.00 \u2022 ISIN: ZM0000000011",
       "history": [
         {
           "date": "23 Dec",
@@ -150,42 +140,24 @@
       ]
     },
     {
-      "ticker": "DCZM",
-      "name": "Dot Com Zambia",
-      "sector": "Technology & Logistics",
-      "price_zmw": 27.43,
+      "ticker": "FARM",
+      "name": "Zambeef / Farm Sector Listing",
+      "sector": "Agriculture",
+      "price_zmw": 5.8,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Dot Com Zambia (DCZM) is listed on the Lusaka Securities Exchange in the Technology & Logistics sector.",
-      "latest_news": "Live LuSE ticker: ZMW 27.43 (+0.00)",
+      "market_cap": "See LuSE",
+      "volume": "0 shares today",
+      "summary": "Zambeef / Farm Sector Listing (FARM, ISIN ZM0000000318) is listed on the Lusaka Securities Exchange (LuSE) in the Agriculture sector.",
+      "latest_news": "Close: ZMW 5.80 \u2022 Vol: 0 shares \u2022 Value: ZMW 0.00 \u2022 ISIN: ZM0000000318",
       "history": [
         {
           "date": "23 Dec",
-          "price": 27.43,
-          "open": 27.15,
-          "high": 27.43,
-          "low": 27.15,
-          "close": 27.43
-        }
-      ]
-    },
-    {
-      "ticker": "KLRE",
-      "name": "KLRE (LuSE Listed)",
-      "sector": "Real Estate & Investments",
-      "price_zmw": 0.37,
-      "change_percent": 2.78,
-      "dividend_yield": "See SENS",
-      "summary": "KLRE (LuSE Listed) (KLRE) is listed on the Lusaka Securities Exchange in the Real Estate & Investments sector.",
-      "latest_news": "Live LuSE ticker: ZMW 0.37 (+0.01)",
-      "history": [
-        {
-          "date": "23 Dec",
-          "price": 0.37,
-          "open": 0.36,
-          "high": 0.37,
-          "low": 0.36,
-          "close": 0.37
+          "price": 5.8,
+          "open": 5.8,
+          "high": 5.8,
+          "low": 5.8,
+          "close": 5.8
         }
       ]
     },
@@ -196,8 +168,10 @@
       "price_zmw": 1.81,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Madison Financial Services (MAFS) is listed on the Lusaka Securities Exchange in the Insurance & Finance sector.",
-      "latest_news": "Live LuSE ticker: ZMW 1.81 (+0.00)",
+      "market_cap": "ZMW 90.5M",
+      "volume": "0 shares today",
+      "summary": "Madison Financial Services Company Plc is a diversified financial group offering general and life insurance, asset management, and microfinance.",
+      "latest_news": "Close: ZMW 1.81 \u2022 Vol: 0 shares \u2022 Value: ZMW 0.00 \u2022 ISIN: ZM0000000391",
       "history": [
         {
           "date": "23 Dec",
@@ -216,8 +190,10 @@
       "price_zmw": 2.6,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "National Breweries (NATB) is listed on the Lusaka Securities Exchange in the Consumer Goods sector.",
-      "latest_news": "Live LuSE ticker: ZMW 2.60 (+0.00)",
+      "market_cap": "ZMW 163.8M",
+      "volume": "1,605 shares (19 trades)",
+      "summary": "National Breweries Plc is Zambia's leading producer and distributor of traditional opaque sorghum beer (Chibuku).",
+      "latest_news": "Close: ZMW 2.60 \u2022 Vol: 1,605 shares \u2022 Value: ZMW 4,173.00 \u2022 ISIN: ZM0000000086",
       "history": [
         {
           "date": "23 Dec",
@@ -230,54 +206,16 @@
       ]
     },
     {
-      "ticker": "OSKP",
-      "name": "Oskp Plc",
-      "sector": "LuSE Listed",
-      "price_zmw": 13.5,
-      "change_percent": 0.0,
-      "dividend_yield": "See SENS",
-      "summary": "Oskp Plc (OSKP) is listed on the Lusaka Securities Exchange in the LuSE Listed sector.",
-      "latest_news": "Live LuSE ticker: ZMW 13.50 (+0.00)",
-      "history": [
-        {
-          "date": "23 Dec",
-          "price": 13.5,
-          "open": 12.76,
-          "high": 13.5,
-          "low": 12.76,
-          "close": 13.5
-        }
-      ]
-    },
-    {
-      "ticker": "PMDZ",
-      "name": "Pamodzi Hotels",
-      "sector": "Hospitality",
-      "price_zmw": 5.0,
-      "change_percent": 0.0,
-      "dividend_yield": "See SENS",
-      "summary": "Pamodzi Hotels (PMDZ) is listed on the Lusaka Securities Exchange in the Hospitality sector.",
-      "latest_news": "Live LuSE ticker: ZMW 5.00 (+0.00)",
-      "history": [
-        {
-          "date": "23 Dec",
-          "price": 5.0,
-          "open": 4.62,
-          "high": 5.0,
-          "low": 4.62,
-          "close": 5.0
-        }
-      ]
-    },
-    {
       "ticker": "PUMA",
       "name": "Puma Energy Zambia",
       "sector": "Energy & Fuel",
       "price_zmw": 5.89,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Puma Energy Zambia (PUMA) is listed on the Lusaka Securities Exchange in the Energy & Fuel sector.",
-      "latest_news": "Live LuSE ticker: ZMW 5.89 (+0.00)",
+      "market_cap": "ZMW 2.94B",
+      "volume": "2,511 shares (104 trades)",
+      "summary": "Puma Energy Zambia Plc imports, stores, and retails fuels, lubricants, and aviation fuel nationwide.",
+      "latest_news": "Close: ZMW 5.89 \u2022 Vol: 2,511 shares \u2022 Value: ZMW 14,770.17 \u2022 ISIN: ZM0000000185",
       "history": [
         {
           "date": "23 Dec",
@@ -290,34 +228,16 @@
       ]
     },
     {
-      "ticker": "REIZUSD",
-      "name": "Real Estate Investments Zambia (USD)",
-      "sector": "Real Estate",
-      "price_zmw": 0.11,
-      "change_percent": 0.0,
-      "dividend_yield": "See SENS",
-      "summary": "Real Estate Investments Zambia (USD) (REIZUSD) is listed on the Lusaka Securities Exchange in the Real Estate sector.",
-      "latest_news": "Live LuSE ticker: ZMW 0.11 (+0.00)",
-      "history": [
-        {
-          "date": "23 Dec",
-          "price": 0.11,
-          "open": 0.11,
-          "high": 0.11,
-          "low": 0.11,
-          "close": 0.11
-        }
-      ]
-    },
-    {
       "ticker": "SCBL",
       "name": "Standard Chartered Zambia",
       "sector": "Banking",
       "price_zmw": 1.16,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Standard Chartered Zambia (SCBL) is listed on the Lusaka Securities Exchange in the Banking sector.",
-      "latest_news": "Live LuSE ticker: ZMW 1.16 (+0.00)",
+      "market_cap": "ZMW 1.93B",
+      "volume": "20,845 shares (101 trades)",
+      "summary": "Standard Chartered Bank Zambia Plc is one of Zambia's oldest commercial banks, offering retail, wealth, and corporate banking.",
+      "latest_news": "Close: ZMW 1.16 \u2022 Vol: 20,845 shares \u2022 Value: ZMW 24,177.74 \u2022 ISIN: ZM0000000094",
       "history": [
         {
           "date": "23 Dec",
@@ -336,8 +256,10 @@
       "price_zmw": 350.0,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Shoprite Holdings (ZDR) (SHOP) is listed on the Lusaka Securities Exchange in the Retail sector.",
-      "latest_news": "Live LuSE ticker: ZMW 350.00 (+0.00)",
+      "market_cap": "ZMW 206.97B",
+      "volume": "11 shares (7 trades)",
+      "summary": "Shoprite Holdings (ZDR) represents Zambian Depositary Receipts of Shoprite Holdings Ltd, operating supermarkets nationwide.",
+      "latest_news": "Close: ZMW 350.00 \u2022 Vol: 11 shares \u2022 Value: ZMW 3,861.00 \u2022 ISIN: ZAE000012084",
       "history": [
         {
           "date": "23 Dec",
@@ -356,8 +278,10 @@
       "price_zmw": 7.8,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Zambian Breweries (ZABR) is listed on the Lusaka Securities Exchange in the Consumer Goods sector.",
-      "latest_news": "Live LuSE ticker: ZMW 7.80 (+0.00)",
+      "market_cap": "ZMW 4.26B",
+      "volume": "841 shares (19 trades)",
+      "summary": "Zambian Breweries Plc is Zambia's largest clear beer and beverage brewer, producing Mosi Lager, Castle, and soft drinks.",
+      "latest_news": "Close: ZMW 7.80 \u2022 Vol: 841 shares \u2022 Value: ZMW 6,559.80 \u2022 ISIN: ZM0000000078",
       "history": [
         {
           "date": "23 Dec",
@@ -370,34 +294,16 @@
       ]
     },
     {
-      "ticker": "ZAMBIA RE",
-      "name": "Zambia Reinsurance Plc",
-      "sector": "Insurance & Finance",
-      "price_zmw": 2.74,
-      "change_percent": 17.6,
-      "dividend_yield": "See SENS",
-      "summary": "Zambia Reinsurance Plc (ZAMBIA RE) is listed on the Lusaka Securities Exchange in the Insurance & Finance sector.",
-      "latest_news": "Live LuSE ticker: ZMW 2.74 (+0.41)",
-      "history": [
-        {
-          "date": "23 Dec",
-          "price": 2.74,
-          "open": 2.74,
-          "high": 2.74,
-          "low": 2.33,
-          "close": 2.74
-        }
-      ]
-    },
-    {
       "ticker": "ZCCM-IH",
       "name": "ZCCM Investments Holdings",
       "sector": "Mining & Investments",
       "price_zmw": 149.0,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "ZCCM Investments Holdings (ZCCM-IH) is listed on the Lusaka Securities Exchange in the Mining & Investments sector.",
-      "latest_news": "Live LuSE ticker: ZMW 149.00 (+0.00)",
+      "market_cap": "ZMW 23.96B",
+      "volume": "60 shares (13 trades)",
+      "summary": "ZCCM Investments Holdings Plc (ZCCM-IH) is Zambia's premier mining investment holding company across copper, gold, emerald, and energy assets.",
+      "latest_news": "Close: ZMW 149.00 \u2022 Vol: 60 shares \u2022 Value: ZMW 8,939.00 \u2022 ISIN: ZM0000000037",
       "history": [
         {
           "date": "23 Dec",
@@ -416,8 +322,10 @@
       "price_zmw": 5.12,
       "change_percent": 0.79,
       "dividend_yield": "See SENS",
-      "summary": "ZAFFICO Plc (ZFCO) is listed on the Lusaka Securities Exchange in the Forestry & Agriculture sector.",
-      "latest_news": "Live LuSE ticker: ZMW 5.12 (+0.04)",
+      "market_cap": "ZMW 2.05B",
+      "volume": "2,384 shares (61 trades)",
+      "summary": "Zambia Forestry and Forest Industries Corporation Plc (ZAFFICO) manages commercial timber plantations on the Copperbelt.",
+      "latest_news": "Close: ZMW 5.12 \u2022 Vol: 2,384 shares \u2022 Value: ZMW 12,178.40 \u2022 ISIN: ZM0000000524",
       "history": [
         {
           "date": "23 Dec",
@@ -436,8 +344,10 @@
       "price_zmw": 1.6,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Zambeef Products (ZMBF) is listed on the Lusaka Securities Exchange in the Agriculture & Retail sector.",
-      "latest_news": "Live LuSE ticker: ZMW 1.60 (+0.00)",
+      "market_cap": "ZMW 480.9M",
+      "volume": "71,560 shares (227 trades)",
+      "summary": "Zambeef Products Plc is one of Southern Africa's largest integrated agribusinesses across beef, chicken, pork, dairy, stockfeed, and retail.",
+      "latest_news": "Close: ZMW 1.60 \u2022 Vol: 71,560 shares \u2022 Value: ZMW 114,491.80 \u2022 ISIN: ZM0000000201",
       "history": [
         {
           "date": "23 Dec",
@@ -456,8 +366,10 @@
       "price_zmw": 18.5,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Metal Fabricators of Zambia (ZAMEFA) (ZMFA) is listed on the Lusaka Securities Exchange in the Manufacturing sector.",
-      "latest_news": "Live LuSE ticker: ZMW 18.50 (+0.00)",
+      "market_cap": "ZMW 501.2M",
+      "volume": "1,055 shares (19 trades)",
+      "summary": "Metal Fabricators of Zambia Plc (ZAMEFA) manufactures copper rod, electrical cables, and conductors in Luanshya.",
+      "latest_news": "Close: ZMW 18.50 \u2022 Vol: 1,055 shares \u2022 Value: ZMW 19,582.20 \u2022 ISIN: ZM0000000243",
       "history": [
         {
           "date": "23 Dec",
@@ -470,14 +382,38 @@
       ]
     },
     {
+      "ticker": "ZMRE",
+      "name": "ZMRE Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 2.74,
+      "change_percent": 17.6,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "1,494 shares (65 trades)",
+      "summary": "ZMRE Plc (ZMRE, ISIN ZM0000000326) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 2.74 \u2022 Vol: 1,494 shares \u2022 Value: ZMW 4,084.95 \u2022 ISIN: ZM0000000326",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 2.74,
+          "open": 2.33,
+          "high": 2.74,
+          "low": 2.33,
+          "close": 2.74
+        }
+      ]
+    },
+    {
       "ticker": "ZNCO",
       "name": "Zanaco",
       "sector": "Banking",
       "price_zmw": 8.99,
-      "change_percent": 0.11,
+      "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "summary": "Zanaco (ZNCO) is listed on the Lusaka Securities Exchange in the Banking sector.",
-      "latest_news": "Live LuSE ticker: ZMW 8.99 (+0.01)",
+      "market_cap": "ZMW 12.98B",
+      "volume": "16,530 shares (285 trades)",
+      "summary": "Zambia National Commercial Bank Plc (Zanaco) is Zambia's largest indigenous commercial bank serving retail, SME, and corporate clients.",
+      "latest_news": "Close: ZMW 8.99 \u2022 Vol: 16,530 shares \u2022 Value: ZMW 148,593.30 \u2022 ISIN: ZM0000000250",
       "history": [
         {
           "date": "23 Dec",
@@ -496,8 +432,10 @@
       "price_zmw": 61.5,
       "change_percent": -2.07,
       "dividend_yield": "See SENS",
-      "summary": "Zambia Sugar Plc (ZSUG) is listed on the Lusaka Securities Exchange in the Agriculture & Consumer sector.",
-      "latest_news": "Live LuSE ticker: ZMW 61.50 (-1.30)",
+      "market_cap": "ZMW 19.47B",
+      "volume": "7,518 shares (53 trades)",
+      "summary": "Zambia Sugar Plc is Zambia's leading cane sugar producer operating the Nakambala Sugar Estate in Mazabuka.",
+      "latest_news": "Close: ZMW 61.50 \u2022 Vol: 7,518 shares \u2022 Value: ZMW 462,577.00 \u2022 ISIN: ZM0000000052",
       "history": [
         {
           "date": "23 Dec",
@@ -508,48 +446,438 @@
           "close": 61.5
         }
       ]
+    },
+    {
+      "ticker": "REIZUSD",
+      "name": "Real Estate Investments Zambia (USD)",
+      "sector": "Real Estate",
+      "price_zmw": 0.11,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "ZMW 7.2M",
+      "volume": "7,996 shares (74 trades)",
+      "summary": "Real Estate Investments Zambia Plc (USD) owns and manages premier commercial office parks and retail malls in Lusaka and the Copperbelt.",
+      "latest_news": "Close: ZMW 0.11 \u2022 Vol: 7,996 shares \u2022 Value: ZMW 879.56 \u2022 ISIN: ZM4000000013",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 0.11,
+          "open": 0.11,
+          "high": 0.11,
+          "low": 0.11,
+          "close": 0.11
+        }
+      ]
+    },
+    {
+      "ticker": "DCZM",
+      "name": "Dot Com Zambia",
+      "sector": "Technology & Logistics",
+      "price_zmw": 27.43,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "ZMW 2.74B",
+      "volume": "393 shares (38 trades)",
+      "summary": "Dot Com Zambia Plc is a Zambian technology, digital payments, and logistics company operating e-commerce and ticketing platforms.",
+      "latest_news": "Close: ZMW 27.43 \u2022 Vol: 393 shares \u2022 Value: ZMW 10,770.64 \u2022 ISIN: ZM0000000581",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 27.43,
+          "open": 27.15,
+          "high": 27.43,
+          "low": 27.15,
+          "close": 27.43
+        }
+      ]
+    },
+    {
+      "ticker": "KLRE",
+      "name": "KLRE (LuSE Listed)",
+      "sector": "Real Estate & Investments",
+      "price_zmw": 0.37,
+      "change_percent": 2.78,
+      "dividend_yield": "See SENS",
+      "market_cap": "ZMW 18.5M",
+      "volume": "104,279 shares (342 trades)",
+      "summary": "KLRE is a LuSE-listed real estate and property investment entity focused on commercial and residential holdings in Zambia.",
+      "latest_news": "Close: ZMW 0.37 \u2022 Vol: 104,279 shares \u2022 Value: ZMW 38,170.99 \u2022 ISIN: ZM0000000599",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 0.37,
+          "open": 0.36,
+          "high": 0.37,
+          "low": 0.36,
+          "close": 0.37
+        }
+      ]
+    },
+    {
+      "ticker": "OSKP",
+      "name": "Oskp Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 13.5,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "ZMW 1.35B",
+      "volume": "3,649 shares (131 trades)",
+      "summary": "Oskp Plc (OSKP, ISIN ZM0000000615) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 13.50 \u2022 Vol: 3,649 shares \u2022 Value: ZMW 49,261.50 \u2022 ISIN: ZM0000000615",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 13.5,
+          "open": 12.76,
+          "high": 13.5,
+          "low": 12.76,
+          "close": 13.5
+        }
+      ]
+    },
+    {
+      "ticker": "Real Estate Investments Zambia",
+      "name": "Real Estate Investments Zambia Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 5.5,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "26-11-2022 shares (5 trades)",
+      "summary": "Real Estate Investments Zambia Plc (Real Estate Investments Zambia, ISIN $4,190,537) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 5.50 \u2022 Vol: 26-11-2022 shares \u2022 Value: ZMW 26-11-2027 \u2022 ISIN: $4,190,537",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 5.5,
+          "open": -2000000175.5,
+          "high": 5.5,
+          "low": -2000000175.5,
+          "close": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "IZWE-MTN 22A",
+      "name": "IZWE-MTN 22A Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 23.5,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "27-07-2024 shares (3 trades)",
+      "summary": "IZWE-MTN 22A Plc (IZWE-MTN 22A, ISIN K69,141,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 23.50 \u2022 Vol: 27-07-2024 shares \u2022 Value: ZMW 31-07-2027 \u2022 ISIN: K69,141,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 23.5,
+          "open": -2000001139.5,
+          "high": 23.5,
+          "low": -2000001139.5,
+          "close": 23.5
+        }
+      ]
+    },
+    {
+      "ticker": "Bayport Financial Services 01-2023 MTNP",
+      "name": "Bayport Financial Services 01-2023 MTNP Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 364500.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "31/05/2023 shares (3 trades)",
+      "summary": "Bayport Financial Services 01-2023 MTNP Plc (Bayport Financial Services 01-2023 MTNP, ISIN K50,047,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 364500.00 \u2022 Vol: 31/05/2023 shares \u2022 Value: ZMW 31/05/2026 \u2022 ISIN: K50,047,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 364500.0,
+          "open": -1999636572.0,
+          "high": 364500.0,
+          "low": -1999636572.0,
+          "close": 364500.0
+        }
+      ]
+    },
+    {
+      "ticker": "Bayport Financial Services 02-2023 MTNP",
+      "name": "Bayport Financial Services 02-2023 MTNP Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 364575.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "31/05/2023 shares (5 trades)",
+      "summary": "Bayport Financial Services 02-2023 MTNP Plc (Bayport Financial Services 02-2023 MTNP, ISIN K58,535,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 364575.00 \u2022 Vol: 31/05/2023 shares \u2022 Value: ZMW 31/05/2028 \u2022 ISIN: K58,535,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 364575.0,
+          "open": -1999636505.0,
+          "high": 364575.0,
+          "low": -1999636505.0,
+          "close": 364575.0
+        }
+      ]
+    },
+    {
+      "ticker": "Bayport Financial Services 03-2023 MTNP",
+      "name": "Bayport Financial Services 03-2023 MTNP Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 364500.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "31/05/2023 shares (3 trades)",
+      "summary": "Bayport Financial Services 03-2023 MTNP Plc (Bayport Financial Services 03-2023 MTNP, ISIN K93,700,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 364500.00 \u2022 Vol: 31/05/2023 shares \u2022 Value: ZMW 31/05/2026 \u2022 ISIN: K93,700,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 364500.0,
+          "open": -1999636598.0,
+          "high": 364500.0,
+          "low": -1999636598.0,
+          "close": 364500.0
+        }
+      ]
+    },
+    {
+      "ticker": "Bayport Financial Services 01-2023-A MTNP",
+      "name": "Bayport Financial Services 01-2023-A MTNP Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 364500.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "07/07/2023 shares (3 trades)",
+      "summary": "Bayport Financial Services 01-2023-A MTNP Plc (Bayport Financial Services 01-2023-A MTNP, ISIN K5,000,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 364500.00 \u2022 Vol: 07/07/2023 shares \u2022 Value: ZMW 07/07/2026 \u2022 ISIN: K5,000,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 364500.0,
+          "open": -1999636606.0,
+          "high": 364500.0,
+          "low": -1999636606.0,
+          "close": 364500.0
+        }
+      ]
+    },
+    {
+      "ticker": "Bayport Financial Services 02-2023-A MTNP",
+      "name": "Bayport Financial Services 02-2023-A MTNP Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 364575.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "07/07/2023 shares (5 trades)",
+      "summary": "Bayport Financial Services 02-2023-A MTNP Plc (Bayport Financial Services 02-2023-A MTNP, ISIN K21,465,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 364575.00 \u2022 Vol: 07/07/2023 shares \u2022 Value: ZMW 07/07/2028 \u2022 ISIN: K21,465,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 364575.0,
+          "open": -1999636539.0,
+          "high": 364575.0,
+          "low": -1999636539.0,
+          "close": 364575.0
+        }
+      ]
+    },
+    {
+      "ticker": "International Finance Corporation 2",
+      "name": "International Finance Corporation 2 Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 0.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "28/08/2023 shares (5 trades)",
+      "summary": "International Finance Corporation 2 Plc (International Finance Corporation 2, ISIN K32,200,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 0.00 \u2022 Vol: 28/08/2023 shares \u2022 Value: ZMW 20/06/2028 \u2022 ISIN: K32,200,000",
+      "history": []
+    },
+    {
+      "ticker": "International Finance Corporation 3",
+      "name": "International Finance Corporation 3 Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 18.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "12/12/2023 shares (5 trades)",
+      "summary": "International Finance Corporation 3 Plc (International Finance Corporation 3, ISIN K234,000,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 18.00 \u2022 Vol: 12/12/2023 shares \u2022 Value: ZMW 20/06/2028 \u2022 ISIN: K234,000,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 18.0,
+          "open": -2000001112.0,
+          "high": 18.0,
+          "low": -2000001112.0,
+          "close": 18.0
+        }
+      ]
+    },
+    {
+      "ticker": "CEC Renewables 01-2023",
+      "name": "CEC Renewables 01-2023 Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 9.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "21/12/2023 shares (15 trades)",
+      "summary": "CEC Renewables 01-2023 Plc (CEC Renewables 01-2023, ISIN $53,538,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 9.00 \u2022 Vol: 21/12/2023 shares \u2022 Value: ZMW 21/12/2038 \u2022 ISIN: $53,538,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 9.0,
+          "open": -2000001162.0,
+          "high": 9.0,
+          "low": -2000001162.0,
+          "close": 9.0
+        }
+      ]
+    },
+    {
+      "ticker": "CEC Renewables 02-2024",
+      "name": "CEC Renewables 02-2024 Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 8.23,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "05/12/2024 shares (15 trades)",
+      "summary": "CEC Renewables 02-2024 Plc (CEC Renewables 02-2024, ISIN $96,728,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 8.23 \u2022 Vol: 05/12/2024 shares \u2022 Value: ZMW 05/12/2039 \u2022 ISIN: $96,728,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 8.23,
+          "open": -2000001180.77,
+          "high": 8.23,
+          "low": -2000001180.77,
+          "close": 8.23
+        }
+      ]
+    },
+    {
+      "ticker": "Bayport Financial Services 04-2023 MTNP",
+      "name": "Bayport Financial Services 04-2023 MTNP Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 364500.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "08/12/2023 shares (3 trades)",
+      "summary": "Bayport Financial Services 04-2023 MTNP Plc (Bayport Financial Services 04-2023 MTNP, ISIN K43,650,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 364500.00 \u2022 Vol: 08/12/2023 shares \u2022 Value: ZMW 08/12/2026 \u2022 ISIN: K43,650,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 364500.0,
+          "open": -1999636648.0,
+          "high": 364500.0,
+          "low": -1999636648.0,
+          "close": 364500.0
+        }
+      ]
+    },
+    {
+      "ticker": "Bayport Financial Services 05-2023 MTNP",
+      "name": "Bayport Financial Services 05-2023 MTNP Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 364575.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "08/12/2023 shares (5 trades)",
+      "summary": "Bayport Financial Services 05-2023 MTNP Plc (Bayport Financial Services 05-2023 MTNP, ISIN K8,500,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 364575.00 \u2022 Vol: 08/12/2023 shares \u2022 Value: ZMW 08/12/2028 \u2022 ISIN: K8,500,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 364575.0,
+          "open": -1999636580.0,
+          "high": 364575.0,
+          "low": -1999636580.0,
+          "close": 364575.0
+        }
+      ]
+    },
+    {
+      "ticker": "IZWE-MTN 23A",
+      "name": "IZWE-MTN 23A Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 19.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "09/07/2025 shares (3 trades)",
+      "summary": "IZWE-MTN 23A Plc (IZWE-MTN 23A, ISIN K71,000,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 19.00 \u2022 Vol: 09/07/2025 shares \u2022 Value: ZMW 09/07/2028 \u2022 ISIN: K71,000,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 19.0,
+          "open": -2000001178.0,
+          "high": 19.0,
+          "low": -2000001178.0,
+          "close": 19.0
+        }
+      ]
+    },
+    {
+      "ticker": "IZWE-MTN 23B",
+      "name": "IZWE-MTN 23B Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 20.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "17/07/2025 shares (3 trades)",
+      "summary": "IZWE-MTN 23B Plc (IZWE-MTN 23B, ISIN K18,150,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 20.00 \u2022 Vol: 17/07/2025 shares \u2022 Value: ZMW 17/07/2028 \u2022 ISIN: K18,150,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 20.0,
+          "open": -2000001185.0,
+          "high": 20.0,
+          "low": -2000001185.0,
+          "close": 20.0
+        }
+      ]
+    },
+    {
+      "ticker": "IZWE-MTN 23C",
+      "name": "IZWE-MTN 23C Plc",
+      "sector": "LuSE Listed",
+      "price_zmw": 33501925.0,
+      "change_percent": 0.0,
+      "dividend_yield": "See SENS",
+      "market_cap": "See LuSE",
+      "volume": "17/07/2025 shares (3 trades)",
+      "summary": "IZWE-MTN 23C Plc (IZWE-MTN 23C, ISIN K21,100,000) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
+      "latest_news": "Close: ZMW 33501925.00 \u2022 Vol: 17/07/2025 shares \u2022 Value: ZMW 17/07/2028 \u2022 ISIN: K21,100,000",
+      "history": [
+        {
+          "date": "23 Dec",
+          "price": 33501925.0,
+          "open": -1966499288.0,
+          "high": 33501925.0,
+          "low": -1966499288.0,
+          "close": 33501925.0
+        }
+      ]
     }
   ],
-  "corporate_actions": [
-    {
-      "id": "sens_1_IZWE PLC- DIVIDEND N",
-      "ticker": "LuSE",
-      "company_name": "LuSE Plc",
-      "type": "DIVIDEND",
-      "title": "IZWE PLC- DIVIDEND NOTICE",
-      "summary": "Dividends \u2022 Official LuSE SENS filing.",
-      "key_date": "22 December, 2026",
-      "pdf_url": "https://www.luse.co.zm/wp-content/uploads/2026/12/IZWE-Notice-of-Dividend-SENS-22.12.2026.pdf"
-    },
-    {
-      "id": "sens_2_ZAMBEEF \u2013 NOTICE AND",
-      "ticker": "LuSE",
-      "company_name": "LuSE Plc",
-      "type": "DIVIDEND",
-      "title": "ZAMBEEF \u2013 NOTICE AND AGENDA OF ANNUAL GENERAL MEETING",
-      "summary": "Annual and Extraordinary General Meeting \u2022 Official LuSE SENS filing.",
-      "key_date": "21 December, 2026",
-      "pdf_url": "https://www.luse.co.zm/wp-content/uploads/2026/12/SENS-Announcement-Zambeef-Products-Plc-Notice-of-AGM-for-2026-21.12.2026.pdf"
-    },
-    {
-      "id": "sens_3_ZAMBEEF 2026 ANUAL R",
-      "ticker": "LuSE",
-      "company_name": "LuSE Plc",
-      "type": "DIVIDEND",
-      "title": "ZAMBEEF 2026 ANUAL REPORT",
-      "summary": "2026, Annual Reports \u2022 Official LuSE SENS filing.",
-      "key_date": "21 December, 2026",
-      "pdf_url": "https://www.luse.co.zm/wp-content/uploads/2026/12/2026-Zambeef-Annual-Report.pdf"
-    },
-    {
-      "id": "sens_4_Zambeef Products Plc",
-      "ticker": "LuSE",
-      "company_name": "LuSE Plc",
-      "type": "DIVIDEND",
-      "title": "Zambeef Products Plc FY2026 Results",
-      "summary": "2026 \u2022 Official LuSE SENS filing.",
-      "key_date": "18 December, 2026",
-      "pdf_url": "https://www.luse.co.zm/wp-content/uploads/2026/12/SENS-Announcement-Zambeef-Products-Plc-FY2026-Results-18.11.2026.pdf"
-    }
-  ]
+  "corporate_actions": []
 }
