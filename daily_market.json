@@ -1,10 +1,12 @@
 {
-  "last_updated": "23 Dec 2026, 20:20 CAT",
+  "last_updated": "23 Dec 2026, 20:51 CAT",
   "lasi": {
     "date": "23/12/2026",
     "value": "25153.28",
     "change": "-26.85",
-    "percent": "-0.11"
+    "percent": "-0.11",
+    "volume": "319,826",
+    "value_traded": "2,292,815.87"
   },
   "stocks": [
     {
@@ -508,5 +510,46 @@
       ]
     }
   ],
-  "corporate_actions": []
+  "corporate_actions": [
+    {
+      "id": "sens_1_IZWE PLC- DIVIDEND N",
+      "ticker": "LuSE",
+      "company_name": "LuSE Plc",
+      "type": "DIVIDEND",
+      "title": "IZWE PLC- DIVIDEND NOTICE",
+      "summary": "Dividends \u2022 Official LuSE SENS filing.",
+      "key_date": "22 December, 2026",
+      "pdf_url": "https://www.luse.co.zm/wp-content/uploads/2026/12/IZWE-Notice-of-Dividend-SENS-22.12.2026.pdf"
+    },
+    {
+      "id": "sens_2_ZAMBEEF \u2013 NOTICE AND",
+      "ticker": "LuSE",
+      "company_name": "LuSE Plc",
+      "type": "DIVIDEND",
+      "title": "ZAMBEEF \u2013 NOTICE AND AGENDA OF ANNUAL GENERAL MEETING",
+      "summary": "Annual and Extraordinary General Meeting \u2022 Official LuSE SENS filing.",
+      "key_date": "21 December, 2026",
+      "pdf_url": "https://www.luse.co.zm/wp-content/uploads/2026/12/SENS-Announcement-Zambeef-Products-Plc-Notice-of-AGM-for-2026-21.12.2026.pdf"
+    },
+    {
+      "id": "sens_3_ZAMBEEF 2026 ANUAL R",
+      "ticker": "LuSE",
+      "company_name": "LuSE Plc",
+      "type": "DIVIDEND",
+      "title": "ZAMBEEF 2026 ANUAL REPORT",
+      "summary": "2026, Annual Reports \u2022 Official LuSE SENS filing.",
+      "key_date": "21 December, 2026",
+      "pdf_url": "https://www.luse.co.zm/wp-content/uploads/2026/12/2026-Zambeef-Annual-Report.pdf"
+    },
+    {
+      "id": "sens_4_Zambeef Products Plc",
+      "ticker": "LuSE",
+      "company_name": "LuSE Plc",
+      "type": "DIVIDEND",
+      "title": "Zambeef Products Plc FY2026 Results",
+      "summary": "2026 \u2022 Official LuSE SENS filing.",
+      "key_date": "18 December, 2026",
+      "pdf_url": "https://www.luse.co.zm/wp-content/uploads/2026/12/SENS-Announcement-Zambeef-Products-Plc-FY2026-Results-18.11.2026.pdf"
+    }
+  ]
 }
