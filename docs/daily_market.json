@@ -1,10 +1,10 @@
 {
-  "last_updated": "23 Dec 2026, 01:33 CAT",
+  "last_updated": "23 Dec 2026, 20:20 CAT",
   "lasi": {
-    "date": "22/12/2026",
-    "value": "25180.13",
-    "change": "+327.77",
-    "percent": "+1.32"
+    "date": "23/12/2026",
+    "value": "25153.28",
+    "change": "-26.85",
+    "percent": "-0.11"
   },
   "stocks": [
     {
@@ -39,11 +39,11 @@
       "ticker": "ATEL",
       "name": "Airtel Networks Zambia",
       "sector": "Telecoms",
-      "price_zmw": 221.35,
-      "change_percent": -0.29,
+      "price_zmw": 221.91,
+      "change_percent": 0.26,
       "dividend_yield": "See SENS",
       "summary": "Airtel Networks Zambia (ATEL) is listed on the Lusaka Securities Exchange in the Telecoms sector.",
-      "latest_news": "Live LuSE ticker: ZMW 221.35 (-0.65)",
+      "latest_news": "Live LuSE ticker: ZMW 221.91 (+0.57)",
       "history": [
         {
           "date": "19 Dec",
@@ -55,11 +55,11 @@
         },
         {
           "date": "23 Dec",
-          "price": 221.35,
+          "price": 221.91,
           "open": 222.0,
           "high": 222.0,
-          "low": 221.35,
-          "close": 221.35
+          "low": 221.34,
+          "close": 221.91
         }
       ]
     },
@@ -123,11 +123,11 @@
       "ticker": "CCAF",
       "name": "CEC Africa Investments",
       "sector": "Energy & Investments",
-      "price_zmw": 2.71,
-      "change_percent": 20.44,
+      "price_zmw": 3.23,
+      "change_percent": 19.19,
       "dividend_yield": "See SENS",
       "summary": "CEC Africa Investments (CCAF) is listed on the Lusaka Securities Exchange in the Energy & Investments sector.",
-      "latest_news": "Live LuSE ticker: ZMW 2.71 (+0.46)",
+      "latest_news": "Live LuSE ticker: ZMW 3.23 (+0.52)",
       "history": [
         {
           "date": "19 Dec",
@@ -139,11 +139,11 @@
         },
         {
           "date": "23 Dec",
-          "price": 2.71,
+          "price": 3.23,
           "open": 2.07,
-          "high": 2.71,
+          "high": 3.23,
           "low": 2.07,
-          "close": 2.71
+          "close": 3.23
         }
       ]
     },
@@ -151,11 +151,11 @@
       "ticker": "CECZ",
       "name": "Copperbelt Energy Corporation",
       "sector": "Energy",
-      "price_zmw": 13.98,
-      "change_percent": 0.07,
+      "price_zmw": 14.01,
+      "change_percent": 0.21,
       "dividend_yield": "See SENS",
       "summary": "Copperbelt Energy Corporation (CECZ) is listed on the Lusaka Securities Exchange in the Energy sector.",
-      "latest_news": "Live LuSE ticker: ZMW 13.98 (+0.01)",
+      "latest_news": "Live LuSE ticker: ZMW 14.01 (+0.03)",
       "history": [
         {
           "date": "19 Dec",
@@ -167,11 +167,11 @@
         },
         {
           "date": "23 Dec",
-          "price": 13.98,
+          "price": 14.01,
           "open": 13.84,
-          "high": 13.98,
+          "high": 14.01,
           "low": 13.84,
-          "close": 13.98
+          "close": 14.01
         }
       ]
     },
@@ -180,10 +180,10 @@
       "name": "Chilanga Cement (Lafarge)",
       "sector": "Construction & Materials",
       "price_zmw": 58.0,
-      "change_percent": 22.49,
+      "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "summary": "Chilanga Cement (Lafarge) (CHIL) is listed on the Lusaka Securities Exchange in the Construction & Materials sector.",
-      "latest_news": "Live LuSE ticker: ZMW 58.00 (+10.65)",
+      "latest_news": "Live LuSE ticker: ZMW 58.00 (+0.00)",
       "history": [
         {
           "date": "19 Dec",
@@ -232,36 +232,14 @@
       ]
     },
     {
-      "ticker": "FQMZ",
-      "name": "First Quantum Minerals (ZDR)",
-      "sector": "Mining",
-      "price_zmw": 0.0,
-      "change_percent": 0.0,
-      "dividend_yield": "See SENS",
-      "summary": "First Quantum Minerals (ZDR) (FQMZ) is listed on the Lusaka Securities Exchange in the Mining sector.",
-      "latest_news": "Awaiting next LuSE trade session",
-      "history": []
-    },
-    {
-      "ticker": "IZWE",
-      "name": "Izwe Loans Zambia",
-      "sector": "Financial Services",
-      "price_zmw": 0.0,
-      "change_percent": 0.0,
-      "dividend_yield": "See SENS",
-      "summary": "Izwe Loans Zambia (IZWE) is listed on the Lusaka Securities Exchange in the Financial Services sector.",
-      "latest_news": "Awaiting next LuSE trade session",
-      "history": []
-    },
-    {
       "ticker": "KLRE",
       "name": "KLRE (LuSE Listed)",
       "sector": "Real Estate & Investments",
-      "price_zmw": 0.36,
-      "change_percent": 0.0,
+      "price_zmw": 0.37,
+      "change_percent": 2.78,
       "dividend_yield": "See SENS",
       "summary": "KLRE (LuSE Listed) (KLRE) is listed on the Lusaka Securities Exchange in the Real Estate & Investments sector.",
-      "latest_news": "Live LuSE ticker: ZMW 0.36 (+0.00)",
+      "latest_news": "Live LuSE ticker: ZMW 0.37 (+0.01)",
       "history": [
         {
           "date": "19 Dec",
@@ -273,11 +251,11 @@
         },
         {
           "date": "23 Dec",
-          "price": 0.36,
+          "price": 0.37,
           "open": 0.36,
-          "high": 0.36,
+          "high": 0.37,
           "low": 0.36,
-          "close": 0.36
+          "close": 0.37
         }
       ]
     },
@@ -342,10 +320,10 @@
       "name": "Oskp Plc",
       "sector": "LuSE Listed",
       "price_zmw": 13.5,
-      "change_percent": 5.8,
+      "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "summary": "Oskp Plc (OSKP) is listed on the Lusaka Securities Exchange in the LuSE Listed sector.",
-      "latest_news": "Live LuSE ticker: ZMW 13.50 (+0.74)",
+      "latest_news": "Live LuSE ticker: ZMW 13.50 (+0.00)",
       "history": [
         {
           "date": "23 Dec",
@@ -521,19 +499,19 @@
       "ticker": "ZAMBIA RE",
       "name": "Zambia Reinsurance Plc",
       "sector": "Insurance & Finance",
-      "price_zmw": 2.33,
-      "change_percent": -14.96,
+      "price_zmw": 2.74,
+      "change_percent": 17.6,
       "dividend_yield": "See SENS",
       "summary": "Zambia Reinsurance Plc (ZAMBIA RE) is listed on the Lusaka Securities Exchange in the Insurance & Finance sector.",
-      "latest_news": "Live LuSE ticker: ZMW 2.33 (-0.41)",
+      "latest_news": "Live LuSE ticker: ZMW 2.74 (+0.41)",
       "history": [
         {
           "date": "23 Dec",
-          "price": 2.33,
+          "price": 2.74,
           "open": 2.74,
           "high": 2.74,
           "low": 2.33,
-          "close": 2.33
+          "close": 2.74
         }
       ]
     },
@@ -542,10 +520,10 @@
       "name": "ZCCM Investments Holdings",
       "sector": "Mining & Investments",
       "price_zmw": 149.0,
-      "change_percent": -0.67,
+      "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "summary": "ZCCM Investments Holdings (ZCCM-IH) is listed on the Lusaka Securities Exchange in the Mining & Investments sector.",
-      "latest_news": "Live LuSE ticker: ZMW 149.00 (-1.00)",
+      "latest_news": "Live LuSE ticker: ZMW 149.00 (+0.00)",
       "history": [
         {
           "date": "23 Dec",
@@ -561,19 +539,19 @@
       "ticker": "ZFCO",
       "name": "ZAFFICO Plc",
       "sector": "Forestry & Agriculture",
-      "price_zmw": 5.08,
-      "change_percent": -2.31,
+      "price_zmw": 5.12,
+      "change_percent": 0.79,
       "dividend_yield": "See SENS",
       "summary": "ZAFFICO Plc (ZFCO) is listed on the Lusaka Securities Exchange in the Forestry & Agriculture sector.",
-      "latest_news": "Live LuSE ticker: ZMW 5.08 (-0.12)",
+      "latest_news": "Live LuSE ticker: ZMW 5.12 (+0.04)",
       "history": [
         {
           "date": "23 Dec",
-          "price": 5.08,
+          "price": 5.12,
           "open": 5.2,
           "high": 5.2,
           "low": 5.08,
-          "close": 5.08
+          "close": 5.12
         }
       ]
     },
@@ -657,11 +635,11 @@
       "ticker": "ZSUG",
       "name": "Zambia Sugar Plc",
       "sector": "Agriculture & Consumer",
-      "price_zmw": 62.8,
-      "change_percent": 0.0,
+      "price_zmw": 61.5,
+      "change_percent": -2.07,
       "dividend_yield": "See SENS",
       "summary": "Zambia Sugar Plc (ZSUG) is listed on the Lusaka Securities Exchange in the Agriculture & Consumer sector.",
-      "latest_news": "Live LuSE ticker: ZMW 62.80 (+0.00)",
+      "latest_news": "Live LuSE ticker: ZMW 61.50 (-1.30)",
       "history": [
         {
           "date": "19 Dec",
@@ -673,11 +651,11 @@
         },
         {
           "date": "23 Dec",
-          "price": 62.8,
+          "price": 61.5,
           "open": 62.8,
           "high": 62.8,
-          "low": 62.8,
-          "close": 62.8
+          "low": 61.5,
+          "close": 61.5
         }
       ]
     }
