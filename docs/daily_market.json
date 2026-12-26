@@ -20,6 +20,14 @@
       "latest_news": "Close: ZMW 99.00 \u2022 Vol: 46 shares \u2022 Value: ZMW 4,458.00 \u2022 ISIN: ZM0000000284",
       "history": [
         {
+          "date": "19 Dec",
+          "price": 99.0,
+          "open": 99.0,
+          "high": 99.0,
+          "low": 99.0,
+          "close": 99.0
+        },
+        {
           "date": "23 Dec",
           "price": 99.0,
           "open": 99.0,
@@ -49,6 +57,14 @@
       "summary": "Airtel Networks Zambia Plc is one of Zambia's largest mobile telecommunications and mobile money (Airtel Money) operators across all ten provinces.",
       "latest_news": "Close: ZMW 221.92 \u2022 Vol: 1,346 shares \u2022 Value: ZMW 297,672.45 \u2022 ISIN: ZM0000000342",
       "history": [
+        {
+          "date": "19 Dec",
+          "price": 222.0,
+          "open": 222.0,
+          "high": 222.0,
+          "low": 222.0,
+          "close": 222.0
+        },
         {
           "date": "23 Dec",
           "price": 221.92,
@@ -80,6 +96,14 @@
       "latest_news": "Close: ZMW 18.74 \u2022 Vol: 405 shares \u2022 Value: ZMW 7,585.64 \u2022 ISIN: ZM0000000102",
       "history": [
         {
+          "date": "19 Dec",
+          "price": 18.74,
+          "open": 18.74,
+          "high": 18.74,
+          "low": 18.74,
+          "close": 18.74
+        },
+        {
           "date": "23 Dec",
           "price": 18.74,
           "open": 18.74,
@@ -109,6 +133,14 @@
       "summary": "British American Tobacco Zambia Plc manufactures, imports, and distributes tobacco products across Zambia from its Lusaka operations.",
       "latest_news": "Close: ZMW 15.98 \u2022 Vol: 604 shares \u2022 Value: ZMW 9,651.59 \u2022 ISIN: ZM0000000029",
       "history": [
+        {
+          "date": "19 Dec",
+          "price": 15.98,
+          "open": 15.98,
+          "high": 15.98,
+          "low": 15.98,
+          "close": 15.98
+        },
         {
           "date": "23 Dec",
           "price": 15.98,
@@ -140,6 +172,14 @@
       "latest_news": "Close: ZMW 14.01 \u2022 Vol: 69,983 shares \u2022 Value: ZMW 983,749.94 \u2022 ISIN: ZM0000000136",
       "history": [
         {
+          "date": "19 Dec",
+          "price": 13.84,
+          "open": 13.84,
+          "high": 13.84,
+          "low": 13.84,
+          "close": 13.84
+        },
+        {
           "date": "23 Dec",
           "price": 14.01,
           "open": 13.84,
@@ -169,6 +209,14 @@
       "summary": "Chilanga Cement Plc is Zambia's leading cement and building materials producer with integrated plants in Chilanga (Lusaka) and Ndola.",
       "latest_news": "Close: ZMW 58.00 \u2022 Vol: 472 shares \u2022 Value: ZMW 27,678.00 \u2022 ISIN: ZM0000000011",
       "history": [
+        {
+          "date": "19 Dec",
+          "price": 47.0,
+          "open": 47.0,
+          "high": 47.0,
+          "low": 47.0,
+          "close": 47.0
+        },
         {
           "date": "23 Dec",
           "price": 58.0,
@@ -230,6 +278,14 @@
       "latest_news": "Close: ZMW 1.81 \u2022 Vol: 0 shares \u2022 Value: ZMW 0.00 \u2022 ISIN: ZM0000000391",
       "history": [
         {
+          "date": "19 Dec",
+          "price": 1.81,
+          "open": 1.81,
+          "high": 1.81,
+          "low": 1.81,
+          "close": 1.81
+        },
+        {
           "date": "23 Dec",
           "price": 1.81,
           "open": 1.81,
@@ -259,6 +315,14 @@
       "summary": "National Breweries Plc is Zambia's leading producer and distributor of traditional opaque sorghum beer (Chibuku).",
       "latest_news": "Close: ZMW 2.60 \u2022 Vol: 1,605 shares \u2022 Value: ZMW 4,173.00 \u2022 ISIN: ZM0000000086",
       "history": [
+        {
+          "date": "19 Dec",
+          "price": 2.6,
+          "open": 2.6,
+          "high": 2.6,
+          "low": 2.6,
+          "close": 2.6
+        },
         {
           "date": "23 Dec",
           "price": 2.6,
@@ -290,6 +354,14 @@
       "latest_news": "Close: ZMW 5.89 \u2022 Vol: 2,511 shares \u2022 Value: ZMW 14,770.17 \u2022 ISIN: ZM0000000185",
       "history": [
         {
+          "date": "19 Dec",
+          "price": 5.89,
+          "open": 5.89,
+          "high": 5.89,
+          "low": 5.89,
+          "close": 5.89
+        },
+        {
           "date": "23 Dec",
           "price": 5.89,
           "open": 5.89,
@@ -319,6 +391,14 @@
       "summary": "Standard Chartered Bank Zambia Plc is one of Zambia's oldest commercial banks, offering retail, wealth, and corporate banking.",
       "latest_news": "Close: ZMW 1.16 \u2022 Vol: 20,845 shares \u2022 Value: ZMW 24,177.74 \u2022 ISIN: ZM0000000094",
       "history": [
+        {
+          "date": "19 Dec",
+          "price": 1.16,
+          "open": 1.16,
+          "high": 1.16,
+          "low": 1.16,
+          "close": 1.16
+        },
         {
           "date": "23 Dec",
           "price": 1.16,
@@ -350,6 +430,14 @@
       "latest_news": "Close: ZMW 350.00 \u2022 Vol: 11 shares \u2022 Value: ZMW 3,861.00 \u2022 ISIN: ZAE000012084",
       "history": [
         {
+          "date": "19 Dec",
+          "price": 350.0,
+          "open": 350.0,
+          "high": 350.0,
+          "low": 350.0,
+          "close": 350.0
+        },
+        {
           "date": "23 Dec",
           "price": 350.0,
           "open": 350.0,
@@ -379,6 +467,14 @@
       "summary": "Zambian Breweries Plc is Zambia's largest clear beer and beverage brewer, producing Mosi Lager, Castle, and soft drinks.",
       "latest_news": "Close: ZMW 7.80 \u2022 Vol: 841 shares \u2022 Value: ZMW 6,559.80 \u2022 ISIN: ZM0000000078",
       "history": [
+        {
+          "date": "19 Dec",
+          "price": 7.8,
+          "open": 7.8,
+          "high": 7.8,
+          "low": 7.8,
+          "close": 7.8
+        },
         {
           "date": "23 Dec",
           "price": 7.8,
@@ -470,6 +566,14 @@
       "latest_news": "Close: ZMW 1.60 \u2022 Vol: 71,560 shares \u2022 Value: ZMW 114,491.80 \u2022 ISIN: ZM0000000201",
       "history": [
         {
+          "date": "19 Dec",
+          "price": 1.6,
+          "open": 1.6,
+          "high": 1.6,
+          "low": 1.6,
+          "close": 1.6
+        },
+        {
           "date": "23 Dec",
           "price": 1.6,
           "open": 1.6,
@@ -560,6 +664,14 @@
       "latest_news": "Close: ZMW 8.99 \u2022 Vol: 16,530 shares \u2022 Value: ZMW 148,593.30 \u2022 ISIN: ZM0000000250",
       "history": [
         {
+          "date": "19 Dec",
+          "price": 8.93,
+          "open": 8.93,
+          "high": 8.93,
+          "low": 8.93,
+          "close": 8.93
+        },
+        {
           "date": "23 Dec",
           "price": 8.99,
           "open": 8.93,
@@ -589,6 +701,14 @@
       "summary": "Zambia Sugar Plc is Zambia's leading cane sugar producer operating the Nakambala Sugar Estate in Mazabuka.",
       "latest_news": "Close: ZMW 61.50 \u2022 Vol: 7,518 shares \u2022 Value: ZMW 462,577.00 \u2022 ISIN: ZM0000000052",
       "history": [
+        {
+          "date": "19 Dec",
+          "price": 62.8,
+          "open": 62.8,
+          "high": 62.8,
+          "low": 62.8,
+          "close": 62.8
+        },
         {
           "date": "23 Dec",
           "price": 61.5,
@@ -650,6 +770,14 @@
       "latest_news": "Close: ZMW 27.43 \u2022 Vol: 393 shares \u2022 Value: ZMW 10,770.64 \u2022 ISIN: ZM0000000581",
       "history": [
         {
+          "date": "19 Dec",
+          "price": 27.15,
+          "open": 27.15,
+          "high": 27.15,
+          "low": 27.15,
+          "close": 27.15
+        },
+        {
           "date": "23 Dec",
           "price": 27.43,
           "open": 27.15,
@@ -679,6 +807,14 @@
       "summary": "KLRE is a LuSE-listed real estate and property investment entity focused on commercial and residential holdings in Zambia.",
       "latest_news": "Close: ZMW 0.37 \u2022 Vol: 104,279 shares \u2022 Value: ZMW 38,170.99 \u2022 ISIN: ZM0000000599",
       "history": [
+        {
+          "date": "19 Dec",
+          "price": 0.36,
+          "open": 0.36,
+          "high": 0.36,
+          "low": 0.36,
+          "close": 0.36
+        },
         {
           "date": "23 Dec",
           "price": 0.37,
