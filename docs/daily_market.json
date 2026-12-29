@@ -1,5 +1,5 @@
 {
-  "last_updated": "24 Dec 2026, 19:06 CAT",
+  "last_updated": "29 Dec 2026, 02:00 CAT",
   "lasi": {
     "date": "",
     "value": "25,153.28",
@@ -15,9 +15,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 2.02B",
-      "volume": "46 shares (5 trades)",
+      "volume": "30 shares (11 trades)",
       "summary": "AECI Mining Explosives (formerly AEL Zambia) manufactures and supplies commercial explosives, initiating systems, and blasting services to Zambia's Copperbelt and North-Western mining houses.",
-      "latest_news": "Close: ZMW 99.00 \u2022 Vol: 46 shares \u2022 Value: ZMW 4,458.00 \u2022 ISIN: ZM0000000284",
+      "latest_news": "Close: ZMW 99.00 \u2022 Vol: 30 shares \u2022 Value: ZMW 2,910.00 \u2022 ISIN: ZM0000000284",
       "history": [
         {
           "date": "19 Dec",
@@ -42,6 +42,14 @@
           "high": 99.0,
           "low": 99.0,
           "close": 99.0
+        },
+        {
+          "date": "29 Dec",
+          "price": 99.0,
+          "open": 99.0,
+          "high": 99.0,
+          "low": 99.0,
+          "close": 99.0
         }
       ]
     },
@@ -49,13 +57,13 @@
       "ticker": "ATEL",
       "name": "Airtel Networks Zambia",
       "sector": "Telecoms",
-      "price_zmw": 221.92,
-      "change_percent": 0.26,
+      "price_zmw": 222.0,
+      "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "market_cap": "ZMW 23.08B",
-      "volume": "1,346 shares (54 trades)",
+      "market_cap": "ZMW 23.09B",
+      "volume": "603 shares (70 trades)",
       "summary": "Airtel Networks Zambia Plc is one of Zambia's largest mobile telecommunications and mobile money (Airtel Money) operators across all ten provinces.",
-      "latest_news": "Close: ZMW 221.92 \u2022 Vol: 1,346 shares \u2022 Value: ZMW 297,672.45 \u2022 ISIN: ZM0000000342",
+      "latest_news": "Close: ZMW 222.00 \u2022 Vol: 603 shares \u2022 Value: ZMW 136,190.58 \u2022 ISIN: ZM0000000342",
       "history": [
         {
           "date": "19 Dec",
@@ -80,6 +88,14 @@
           "high": 221.92,
           "low": 221.35,
           "close": 221.92
+        },
+        {
+          "date": "29 Dec",
+          "price": 222.0,
+          "open": 222.0,
+          "high": 222.0,
+          "low": 222.0,
+          "close": 222.0
         }
       ]
     },
@@ -88,12 +104,12 @@
       "name": "Zambia Bata Shoe Company",
       "sector": "Retail & Manufacturing",
       "price_zmw": 18.74,
-      "change_percent": 0.0,
+      "change_percent": 0.21,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 1.43B",
-      "volume": "405 shares (46 trades)",
+      "volume": "1,176 shares (178 trades)",
       "summary": "Zambia Bata Shoe Company Plc manufactures and retails footwear and leather products across Zambia through its nationwide retail store network.",
-      "latest_news": "Close: ZMW 18.74 \u2022 Vol: 405 shares \u2022 Value: ZMW 7,585.64 \u2022 ISIN: ZM0000000102",
+      "latest_news": "Close: ZMW 18.74 \u2022 Vol: 1,176 shares \u2022 Value: ZMW 22,000.58 \u2022 ISIN: ZM0000000102",
       "history": [
         {
           "date": "19 Dec",
@@ -117,6 +133,14 @@
           "open": 18.74,
           "high": 18.74,
           "low": 18.74,
+          "close": 18.74
+        },
+        {
+          "date": "29 Dec",
+          "price": 18.74,
+          "open": 18.7,
+          "high": 18.74,
+          "low": 18.7,
           "close": 18.74
         }
       ]
@@ -125,13 +149,13 @@
       "ticker": "BATZ",
       "name": "British American Tobacco Zambia",
       "sector": "Consumer Goods",
-      "price_zmw": 15.98,
+      "price_zmw": 15.97,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "market_cap": "ZMW 3.40B",
-      "volume": "604 shares (36 trades)",
+      "market_cap": "ZMW 3.39B",
+      "volume": "1,705 shares (88 trades)",
       "summary": "British American Tobacco Zambia Plc manufactures, imports, and distributes tobacco products across Zambia from its Lusaka operations.",
-      "latest_news": "Close: ZMW 15.98 \u2022 Vol: 604 shares \u2022 Value: ZMW 9,651.59 \u2022 ISIN: ZM0000000029",
+      "latest_news": "Close: ZMW 15.97 \u2022 Vol: 1,705 shares \u2022 Value: ZMW 27,232.57 \u2022 ISIN: ZM0000000029",
       "history": [
         {
           "date": "19 Dec",
@@ -156,6 +180,14 @@
           "high": 15.98,
           "low": 15.98,
           "close": 15.98
+        },
+        {
+          "date": "29 Dec",
+          "price": 15.97,
+          "open": 15.97,
+          "high": 15.97,
+          "low": 15.97,
+          "close": 15.97
         }
       ]
     },
@@ -163,13 +195,13 @@
       "ticker": "CECZ",
       "name": "Copperbelt Energy Corporation",
       "sector": "Energy",
-      "price_zmw": 14.01,
-      "change_percent": 0.21,
+      "price_zmw": 15.6,
+      "change_percent": 11.35,
       "dividend_yield": "See SENS",
-      "market_cap": "ZMW 22.77B",
-      "volume": "69,983 shares (269 trades)",
+      "market_cap": "ZMW 25.35B",
+      "volume": "6,785 shares (327 trades)",
       "summary": "Copperbelt Energy Corporation Plc (CEC) is an independent power transmission, generation, and distribution company supplying Zambia's Copperbelt mines and DRC interconnectors.",
-      "latest_news": "Close: ZMW 14.01 \u2022 Vol: 69,983 shares \u2022 Value: ZMW 983,749.94 \u2022 ISIN: ZM0000000136",
+      "latest_news": "Close: ZMW 15.60 \u2022 Vol: 6,785 shares \u2022 Value: ZMW 105,472.17 \u2022 ISIN: ZM0000000136",
       "history": [
         {
           "date": "19 Dec",
@@ -194,6 +226,14 @@
           "high": 14.01,
           "low": 13.98,
           "close": 14.01
+        },
+        {
+          "date": "29 Dec",
+          "price": 15.6,
+          "open": 14.01,
+          "high": 15.6,
+          "low": 14.01,
+          "close": 15.6
         }
       ]
     },
@@ -201,13 +241,13 @@
       "ticker": "CHIL",
       "name": "Chilanga Cement (Lafarge)",
       "sector": "Construction & Materials",
-      "price_zmw": 58.0,
-      "change_percent": 0.0,
+      "price_zmw": 50.0,
+      "change_percent": -15.7,
       "dividend_yield": "See SENS",
-      "market_cap": "ZMW 11.60B",
-      "volume": "472 shares (42 trades)",
+      "market_cap": "ZMW 10.00B",
+      "volume": "1,231 shares (84 trades)",
       "summary": "Chilanga Cement Plc is Zambia's leading cement and building materials producer with integrated plants in Chilanga (Lusaka) and Ndola.",
-      "latest_news": "Close: ZMW 58.00 \u2022 Vol: 472 shares \u2022 Value: ZMW 27,678.00 \u2022 ISIN: ZM0000000011",
+      "latest_news": "Close: ZMW 50.00 \u2022 Vol: 1,231 shares \u2022 Value: ZMW 64,873.58 \u2022 ISIN: ZM0000000011",
       "history": [
         {
           "date": "19 Dec",
@@ -232,6 +272,14 @@
           "high": 58.0,
           "low": 58.0,
           "close": 58.0
+        },
+        {
+          "date": "29 Dec",
+          "price": 50.0,
+          "open": 59.31,
+          "high": 59.31,
+          "low": 50.0,
+          "close": 50.0
         }
       ]
     },
@@ -262,6 +310,14 @@
           "high": 5.8,
           "low": 5.8,
           "close": 5.8
+        },
+        {
+          "date": "29 Dec",
+          "price": 5.8,
+          "open": 5.8,
+          "high": 5.8,
+          "low": 5.8,
+          "close": 5.8
         }
       ]
     },
@@ -273,9 +329,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 90.5M",
-      "volume": "0 shares today",
+      "volume": "2,800 shares (71 trades)",
       "summary": "Madison Financial Services Company Plc is a diversified financial group offering general and life insurance, asset management, and microfinance.",
-      "latest_news": "Close: ZMW 1.81 \u2022 Vol: 0 shares \u2022 Value: ZMW 0.00 \u2022 ISIN: ZM0000000391",
+      "latest_news": "Close: ZMW 1.81 \u2022 Vol: 2,800 shares \u2022 Value: ZMW 5,068.80 \u2022 ISIN: ZM0000000391",
       "history": [
         {
           "date": "19 Dec",
@@ -295,6 +351,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 1.81,
+          "open": 1.81,
+          "high": 1.81,
+          "low": 1.81,
+          "close": 1.81
+        },
+        {
+          "date": "29 Dec",
           "price": 1.81,
           "open": 1.81,
           "high": 1.81,
@@ -311,9 +375,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 163.8M",
-      "volume": "1,605 shares (19 trades)",
+      "volume": "955 shares (65 trades)",
       "summary": "National Breweries Plc is Zambia's leading producer and distributor of traditional opaque sorghum beer (Chibuku).",
-      "latest_news": "Close: ZMW 2.60 \u2022 Vol: 1,605 shares \u2022 Value: ZMW 4,173.00 \u2022 ISIN: ZM0000000086",
+      "latest_news": "Close: ZMW 2.60 \u2022 Vol: 955 shares \u2022 Value: ZMW 2,482.90 \u2022 ISIN: ZM0000000086",
       "history": [
         {
           "date": "19 Dec",
@@ -333,6 +397,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 2.6,
+          "open": 2.6,
+          "high": 2.6,
+          "low": 2.6,
+          "close": 2.6
+        },
+        {
+          "date": "29 Dec",
           "price": 2.6,
           "open": 2.6,
           "high": 2.6,
@@ -349,9 +421,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 2.94B",
-      "volume": "2,511 shares (104 trades)",
+      "volume": "2,670 shares (188 trades)",
       "summary": "Puma Energy Zambia Plc imports, stores, and retails fuels, lubricants, and aviation fuel nationwide.",
-      "latest_news": "Close: ZMW 5.89 \u2022 Vol: 2,511 shares \u2022 Value: ZMW 14,770.17 \u2022 ISIN: ZM0000000185",
+      "latest_news": "Close: ZMW 5.89 \u2022 Vol: 2,670 shares \u2022 Value: ZMW 15,720.36 \u2022 ISIN: ZM0000000185",
       "history": [
         {
           "date": "19 Dec",
@@ -371,6 +443,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 5.89,
+          "open": 5.89,
+          "high": 5.89,
+          "low": 5.89,
+          "close": 5.89
+        },
+        {
+          "date": "29 Dec",
           "price": 5.89,
           "open": 5.89,
           "high": 5.89,
@@ -387,9 +467,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 1.93B",
-      "volume": "20,845 shares (101 trades)",
+      "volume": "19,044 shares (222 trades)",
       "summary": "Standard Chartered Bank Zambia Plc is one of Zambia's oldest commercial banks, offering retail, wealth, and corporate banking.",
-      "latest_news": "Close: ZMW 1.16 \u2022 Vol: 20,845 shares \u2022 Value: ZMW 24,177.74 \u2022 ISIN: ZM0000000094",
+      "latest_news": "Close: ZMW 1.16 \u2022 Vol: 19,044 shares \u2022 Value: ZMW 22,091.09 \u2022 ISIN: ZM0000000094",
       "history": [
         {
           "date": "19 Dec",
@@ -409,6 +489,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 1.16,
+          "open": 1.16,
+          "high": 1.16,
+          "low": 1.16,
+          "close": 1.16
+        },
+        {
+          "date": "29 Dec",
           "price": 1.16,
           "open": 1.16,
           "high": 1.16,
@@ -425,9 +513,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 206.97B",
-      "volume": "11 shares (7 trades)",
+      "volume": "11 shares (8 trades)",
       "summary": "Shoprite Holdings (ZDR) represents Zambian Depositary Receipts of Shoprite Holdings Ltd, operating supermarkets nationwide.",
-      "latest_news": "Close: ZMW 350.00 \u2022 Vol: 11 shares \u2022 Value: ZMW 3,861.00 \u2022 ISIN: ZAE000012084",
+      "latest_news": "Close: ZMW 350.00 \u2022 Vol: 11 shares \u2022 Value: ZMW 3,850.00 \u2022 ISIN: ZAE000012084",
       "history": [
         {
           "date": "19 Dec",
@@ -447,6 +535,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 350.0,
+          "open": 350.0,
+          "high": 350.0,
+          "low": 350.0,
+          "close": 350.0
+        },
+        {
+          "date": "29 Dec",
           "price": 350.0,
           "open": 350.0,
           "high": 350.0,
@@ -463,9 +559,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 4.26B",
-      "volume": "841 shares (19 trades)",
+      "volume": "546 shares (45 trades)",
       "summary": "Zambian Breweries Plc is Zambia's largest clear beer and beverage brewer, producing Mosi Lager, Castle, and soft drinks.",
-      "latest_news": "Close: ZMW 7.80 \u2022 Vol: 841 shares \u2022 Value: ZMW 6,559.80 \u2022 ISIN: ZM0000000078",
+      "latest_news": "Close: ZMW 7.80 \u2022 Vol: 546 shares \u2022 Value: ZMW 4,258.80 \u2022 ISIN: ZM0000000078",
       "history": [
         {
           "date": "19 Dec",
@@ -485,6 +581,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 7.8,
+          "open": 7.8,
+          "high": 7.8,
+          "low": 7.8,
+          "close": 7.8
+        },
+        {
+          "date": "29 Dec",
           "price": 7.8,
           "open": 7.8,
           "high": 7.8,
@@ -501,9 +605,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 23.96B",
-      "volume": "60 shares (13 trades)",
+      "volume": "476 shares (19 trades)",
       "summary": "ZCCM Investments Holdings Plc (ZCCM-IH) is Zambia's premier mining investment holding company across copper, gold, emerald, and energy assets.",
-      "latest_news": "Close: ZMW 149.00 \u2022 Vol: 60 shares \u2022 Value: ZMW 8,939.00 \u2022 ISIN: ZM0000000037",
+      "latest_news": "Close: ZMW 149.00 \u2022 Vol: 476 shares \u2022 Value: ZMW 70,924.00 \u2022 ISIN: ZM0000000037",
       "history": [
         {
           "date": "23 Dec",
@@ -520,6 +624,14 @@
           "high": 149.0,
           "low": 149.0,
           "close": 149.0
+        },
+        {
+          "date": "29 Dec",
+          "price": 149.0,
+          "open": 149.0,
+          "high": 149.0,
+          "low": 149.0,
+          "close": 149.0
         }
       ]
     },
@@ -527,13 +639,13 @@
       "ticker": "ZFCO",
       "name": "ZAFFICO Plc",
       "sector": "Forestry & Agriculture",
-      "price_zmw": 5.12,
-      "change_percent": 0.79,
+      "price_zmw": 5.17,
+      "change_percent": 0.58,
       "dividend_yield": "See SENS",
-      "market_cap": "ZMW 2.05B",
-      "volume": "2,384 shares (61 trades)",
+      "market_cap": "ZMW 2.07B",
+      "volume": "4,613 shares (158 trades)",
       "summary": "Zambia Forestry and Forest Industries Corporation Plc (ZAFFICO) manages commercial timber plantations on the Copperbelt.",
-      "latest_news": "Close: ZMW 5.12 \u2022 Vol: 2,384 shares \u2022 Value: ZMW 12,178.40 \u2022 ISIN: ZM0000000524",
+      "latest_news": "Close: ZMW 5.17 \u2022 Vol: 4,613 shares \u2022 Value: ZMW 23,780.80 \u2022 ISIN: ZM0000000524",
       "history": [
         {
           "date": "23 Dec",
@@ -550,6 +662,14 @@
           "high": 5.12,
           "low": 5.08,
           "close": 5.12
+        },
+        {
+          "date": "29 Dec",
+          "price": 5.17,
+          "open": 5.14,
+          "high": 5.17,
+          "low": 5.14,
+          "close": 5.17
         }
       ]
     },
@@ -561,9 +681,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 480.9M",
-      "volume": "71,560 shares (227 trades)",
+      "volume": "57,270 shares (295 trades)",
       "summary": "Zambeef Products Plc is one of Southern Africa's largest integrated agribusinesses across beef, chicken, pork, dairy, stockfeed, and retail.",
-      "latest_news": "Close: ZMW 1.60 \u2022 Vol: 71,560 shares \u2022 Value: ZMW 114,491.80 \u2022 ISIN: ZM0000000201",
+      "latest_news": "Close: ZMW 1.60 \u2022 Vol: 57,270 shares \u2022 Value: ZMW 91,630.90 \u2022 ISIN: ZM0000000201",
       "history": [
         {
           "date": "19 Dec",
@@ -588,6 +708,14 @@
           "high": 1.6,
           "low": 1.6,
           "close": 1.6
+        },
+        {
+          "date": "29 Dec",
+          "price": 1.6,
+          "open": 1.6,
+          "high": 1.6,
+          "low": 1.6,
+          "close": 1.6
         }
       ]
     },
@@ -599,9 +727,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 501.2M",
-      "volume": "1,055 shares (19 trades)",
+      "volume": "166 shares (22 trades)",
       "summary": "Metal Fabricators of Zambia Plc (ZAMEFA) manufactures copper rod, electrical cables, and conductors in Luanshya.",
-      "latest_news": "Close: ZMW 18.50 \u2022 Vol: 1,055 shares \u2022 Value: ZMW 19,582.20 \u2022 ISIN: ZM0000000243",
+      "latest_news": "Close: ZMW 18.50 \u2022 Vol: 166 shares \u2022 Value: ZMW 3,416.00 \u2022 ISIN: ZM0000000243",
       "history": [
         {
           "date": "23 Dec",
@@ -613,6 +741,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 18.5,
+          "open": 18.5,
+          "high": 18.5,
+          "low": 18.5,
+          "close": 18.5
+        },
+        {
+          "date": "29 Dec",
           "price": 18.5,
           "open": 18.5,
           "high": 18.5,
@@ -626,12 +762,12 @@
       "name": "ZMRE Plc",
       "sector": "LuSE Listed",
       "price_zmw": 2.74,
-      "change_percent": 17.6,
+      "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "See LuSE",
-      "volume": "1,494 shares (65 trades)",
+      "volume": "1,007 shares (37 trades)",
       "summary": "ZMRE Plc (ZMRE, ISIN ZM0000000326) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
-      "latest_news": "Close: ZMW 2.74 \u2022 Vol: 1,494 shares \u2022 Value: ZMW 4,084.95 \u2022 ISIN: ZM0000000326",
+      "latest_news": "Close: ZMW 2.74 \u2022 Vol: 1,007 shares \u2022 Value: ZMW 2,759.14 \u2022 ISIN: ZM0000000326",
       "history": [
         {
           "date": "23 Dec",
@@ -648,6 +784,14 @@
           "high": 2.74,
           "low": 2.33,
           "close": 2.74
+        },
+        {
+          "date": "29 Dec",
+          "price": 2.74,
+          "open": 2.74,
+          "high": 2.74,
+          "low": 2.74,
+          "close": 2.74
         }
       ]
     },
@@ -655,13 +799,13 @@
       "ticker": "ZNCO",
       "name": "Zanaco",
       "sector": "Banking",
-      "price_zmw": 8.99,
-      "change_percent": 0.0,
+      "price_zmw": 10.1,
+      "change_percent": 12.35,
       "dividend_yield": "See SENS",
-      "market_cap": "ZMW 12.98B",
-      "volume": "16,530 shares (285 trades)",
+      "market_cap": "ZMW 14.58B",
+      "volume": "7,029 shares (327 trades)",
       "summary": "Zambia National Commercial Bank Plc (Zanaco) is Zambia's largest indigenous commercial bank serving retail, SME, and corporate clients.",
-      "latest_news": "Close: ZMW 8.99 \u2022 Vol: 16,530 shares \u2022 Value: ZMW 148,593.30 \u2022 ISIN: ZM0000000250",
+      "latest_news": "Close: ZMW 10.10 \u2022 Vol: 7,029 shares \u2022 Value: ZMW 69,730.18 \u2022 ISIN: ZM0000000250",
       "history": [
         {
           "date": "19 Dec",
@@ -686,6 +830,14 @@
           "high": 8.99,
           "low": 8.99,
           "close": 8.99
+        },
+        {
+          "date": "29 Dec",
+          "price": 10.1,
+          "open": 8.99,
+          "high": 10.1,
+          "low": 8.99,
+          "close": 10.1
         }
       ]
     },
@@ -694,12 +846,12 @@
       "name": "Zambia Sugar Plc",
       "sector": "Agriculture & Consumer",
       "price_zmw": 61.5,
-      "change_percent": -2.07,
+      "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 19.47B",
-      "volume": "7,518 shares (53 trades)",
+      "volume": "188 shares (45 trades)",
       "summary": "Zambia Sugar Plc is Zambia's leading cane sugar producer operating the Nakambala Sugar Estate in Mazabuka.",
-      "latest_news": "Close: ZMW 61.50 \u2022 Vol: 7,518 shares \u2022 Value: ZMW 462,577.00 \u2022 ISIN: ZM0000000052",
+      "latest_news": "Close: ZMW 61.50 \u2022 Vol: 188 shares \u2022 Value: ZMW 11,374.30 \u2022 ISIN: ZM0000000052",
       "history": [
         {
           "date": "19 Dec",
@@ -724,6 +876,14 @@
           "high": 62.8,
           "low": 61.5,
           "close": 61.5
+        },
+        {
+          "date": "29 Dec",
+          "price": 61.5,
+          "open": 61.5,
+          "high": 61.5,
+          "low": 61.5,
+          "close": 61.5
         }
       ]
     },
@@ -735,9 +895,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 7.2M",
-      "volume": "7,996 shares (74 trades)",
+      "volume": "11,684 shares (88 trades)",
       "summary": "Real Estate Investments Zambia Plc (USD) owns and manages premier commercial office parks and retail malls in Lusaka and the Copperbelt.",
-      "latest_news": "Close: ZMW 0.11 \u2022 Vol: 7,996 shares \u2022 Value: ZMW 879.56 \u2022 ISIN: ZM4000000013",
+      "latest_news": "Close: ZMW 0.11 \u2022 Vol: 11,684 shares \u2022 Value: ZMW 1,285.24 \u2022 ISIN: ZM4000000013",
       "history": [
         {
           "date": "23 Dec",
@@ -754,6 +914,14 @@
           "high": 0.11,
           "low": 0.11,
           "close": 0.11
+        },
+        {
+          "date": "29 Dec",
+          "price": 0.11,
+          "open": 0.11,
+          "high": 0.11,
+          "low": 0.11,
+          "close": 0.11
         }
       ]
     },
@@ -761,13 +929,13 @@
       "ticker": "DCZM",
       "name": "Dot Com Zambia",
       "sector": "Technology & Logistics",
-      "price_zmw": 27.43,
+      "price_zmw": 27.24,
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
-      "market_cap": "ZMW 2.74B",
-      "volume": "393 shares (38 trades)",
+      "market_cap": "ZMW 2.72B",
+      "volume": "308 shares (36 trades)",
       "summary": "Dot Com Zambia Plc is a Zambian technology, digital payments, and logistics company operating e-commerce and ticketing platforms.",
-      "latest_news": "Close: ZMW 27.43 \u2022 Vol: 393 shares \u2022 Value: ZMW 10,770.64 \u2022 ISIN: ZM0000000581",
+      "latest_news": "Close: ZMW 27.24 \u2022 Vol: 308 shares \u2022 Value: ZMW 8,400.40 \u2022 ISIN: ZM0000000581",
       "history": [
         {
           "date": "19 Dec",
@@ -792,6 +960,14 @@
           "high": 27.43,
           "low": 27.43,
           "close": 27.43
+        },
+        {
+          "date": "29 Dec",
+          "price": 27.24,
+          "open": 27.24,
+          "high": 27.24,
+          "low": 27.24,
+          "close": 27.24
         }
       ]
     },
@@ -800,12 +976,12 @@
       "name": "KLRE (LuSE Listed)",
       "sector": "Real Estate & Investments",
       "price_zmw": 0.37,
-      "change_percent": 2.78,
+      "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 18.5M",
-      "volume": "104,279 shares (342 trades)",
+      "volume": "135,572 shares (400 trades)",
       "summary": "KLRE is a LuSE-listed real estate and property investment entity focused on commercial and residential holdings in Zambia.",
-      "latest_news": "Close: ZMW 0.37 \u2022 Vol: 104,279 shares \u2022 Value: ZMW 38,170.99 \u2022 ISIN: ZM0000000599",
+      "latest_news": "Close: ZMW 0.37 \u2022 Vol: 135,572 shares \u2022 Value: ZMW 50,037.41 \u2022 ISIN: ZM0000000599",
       "history": [
         {
           "date": "19 Dec",
@@ -830,6 +1006,14 @@
           "high": 0.37,
           "low": 0.36,
           "close": 0.37
+        },
+        {
+          "date": "29 Dec",
+          "price": 0.37,
+          "open": 0.37,
+          "high": 0.37,
+          "low": 0.37,
+          "close": 0.37
         }
       ]
     },
@@ -841,9 +1025,9 @@
       "change_percent": 0.0,
       "dividend_yield": "See SENS",
       "market_cap": "ZMW 1.35B",
-      "volume": "3,649 shares (131 trades)",
+      "volume": "1,173 shares (66 trades)",
       "summary": "Oskp Plc (OSKP, ISIN ZM0000000615) is listed on the Lusaka Securities Exchange (LuSE) in the LuSE Listed sector.",
-      "latest_news": "Close: ZMW 13.50 \u2022 Vol: 3,649 shares \u2022 Value: ZMW 49,261.50 \u2022 ISIN: ZM0000000615",
+      "latest_news": "Close: ZMW 13.50 \u2022 Vol: 1,173 shares \u2022 Value: ZMW 15,830.50 \u2022 ISIN: ZM0000000615",
       "history": [
         {
           "date": "23 Dec",
@@ -855,6 +1039,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 13.5,
+          "open": 13.5,
+          "high": 13.5,
+          "low": 13.5,
+          "close": 13.5
+        },
+        {
+          "date": "29 Dec",
           "price": 13.5,
           "open": 13.5,
           "high": 13.5,
@@ -890,6 +1082,14 @@
           "high": 5.5,
           "low": -2000000175.5,
           "close": 5.5
+        },
+        {
+          "date": "29 Dec",
+          "price": 5.5,
+          "open": -2000000175.5,
+          "high": 5.5,
+          "low": -2000000175.5,
+          "close": 5.5
         }
       ]
     },
@@ -915,6 +1115,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 23.5,
+          "open": -2000001139.5,
+          "high": 23.5,
+          "low": -2000001139.5,
+          "close": 23.5
+        },
+        {
+          "date": "29 Dec",
           "price": 23.5,
           "open": -2000001139.5,
           "high": 23.5,
@@ -950,6 +1158,14 @@
           "high": 364500.0,
           "low": -1999636572.0,
           "close": 364500.0
+        },
+        {
+          "date": "29 Dec",
+          "price": 364500.0,
+          "open": -1999636572.0,
+          "high": 364500.0,
+          "low": -1999636572.0,
+          "close": 364500.0
         }
       ]
     },
@@ -975,6 +1191,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 364575.0,
+          "open": -1999636505.0,
+          "high": 364575.0,
+          "low": -1999636505.0,
+          "close": 364575.0
+        },
+        {
+          "date": "29 Dec",
           "price": 364575.0,
           "open": -1999636505.0,
           "high": 364575.0,
@@ -1010,6 +1234,14 @@
           "high": 364500.0,
           "low": -1999636598.0,
           "close": 364500.0
+        },
+        {
+          "date": "29 Dec",
+          "price": 364500.0,
+          "open": -1999636598.0,
+          "high": 364500.0,
+          "low": -1999636598.0,
+          "close": 364500.0
         }
       ]
     },
@@ -1040,6 +1272,14 @@
           "high": 364500.0,
           "low": -1999636606.0,
           "close": 364500.0
+        },
+        {
+          "date": "29 Dec",
+          "price": 364500.0,
+          "open": -1999636606.0,
+          "high": 364500.0,
+          "low": -1999636606.0,
+          "close": 364500.0
         }
       ]
     },
@@ -1065,6 +1305,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 364575.0,
+          "open": -1999636539.0,
+          "high": 364575.0,
+          "low": -1999636539.0,
+          "close": 364575.0
+        },
+        {
+          "date": "29 Dec",
           "price": 364575.0,
           "open": -1999636539.0,
           "high": 364575.0,
@@ -1113,6 +1361,14 @@
           "high": 18.0,
           "low": -2000001112.0,
           "close": 18.0
+        },
+        {
+          "date": "29 Dec",
+          "price": 18.0,
+          "open": -2000001112.0,
+          "high": 18.0,
+          "low": -2000001112.0,
+          "close": 18.0
         }
       ]
     },
@@ -1138,6 +1394,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 9.0,
+          "open": -2000001162.0,
+          "high": 9.0,
+          "low": -2000001162.0,
+          "close": 9.0
+        },
+        {
+          "date": "29 Dec",
           "price": 9.0,
           "open": -2000001162.0,
           "high": 9.0,
@@ -1173,6 +1437,14 @@
           "high": 8.23,
           "low": -2000001180.77,
           "close": 8.23
+        },
+        {
+          "date": "29 Dec",
+          "price": 8.23,
+          "open": -2000001180.77,
+          "high": 8.23,
+          "low": -2000001180.77,
+          "close": 8.23
         }
       ]
     },
@@ -1198,6 +1470,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 364500.0,
+          "open": -1999636648.0,
+          "high": 364500.0,
+          "low": -1999636648.0,
+          "close": 364500.0
+        },
+        {
+          "date": "29 Dec",
           "price": 364500.0,
           "open": -1999636648.0,
           "high": 364500.0,
@@ -1233,6 +1513,14 @@
           "high": 364575.0,
           "low": -1999636580.0,
           "close": 364575.0
+        },
+        {
+          "date": "29 Dec",
+          "price": 364575.0,
+          "open": -1999636580.0,
+          "high": 364575.0,
+          "low": -1999636580.0,
+          "close": 364575.0
         }
       ]
     },
@@ -1258,6 +1546,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 19.0,
+          "open": -2000001178.0,
+          "high": 19.0,
+          "low": -2000001178.0,
+          "close": 19.0
+        },
+        {
+          "date": "29 Dec",
           "price": 19.0,
           "open": -2000001178.0,
           "high": 19.0,
@@ -1293,6 +1589,14 @@
           "high": 20.0,
           "low": -2000001185.0,
           "close": 20.0
+        },
+        {
+          "date": "29 Dec",
+          "price": 20.0,
+          "open": -2000001185.0,
+          "high": 20.0,
+          "low": -2000001185.0,
+          "close": 20.0
         }
       ]
     },
@@ -1318,6 +1622,14 @@
         },
         {
           "date": "24 Dec",
+          "price": 33501925.0,
+          "open": -1966499288.0,
+          "high": 33501925.0,
+          "low": -1966499288.0,
+          "close": 33501925.0
+        },
+        {
+          "date": "29 Dec",
           "price": 33501925.0,
           "open": -1966499288.0,
           "high": 33501925.0,
