@@ -134,7 +134,7 @@ def main():
                 if ((a.innerText || "").trim().toLowerCase() === "download") {
                     const card = a.closest("div, article, li, section") || a.parentElement;
                     const lines = (card ? card.innerText : "")
-                        .split("\n").map(s => s.trim()).filter(s => s && s.toLowerCase() !== "download");
+                        .splitlines().map(s => s.trim()).filter(s => s && s.toLowerCase() !== "download");
                     if (lines.length >= 1) {
                         results.push({
                             title: lines[0],
