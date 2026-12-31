@@ -1,0 +1,37 @@
+name: Daily LuSE Market Sync
+
+on:
+  schedule:
+    # Runs Monday-Friday at 10:45 UTC (12:45 PM CAT, right after LuSE closes)
+    - cron: "45 10 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-luse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Playwright & Chromium
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Run LuSE Scraper
+        run: python sync_luse.py
+
+      - name: Commit and Push Updated Prices
+        run: |
+          git config user.name "ZedStocks Bot"
+          git config user.email "bot@zedstocks.github.io"
+          git add daily_market.json docs/daily_market.json
+          git diff --staged --quiet || (git commit -m "Auto-sync LuSE market data" && git push)
