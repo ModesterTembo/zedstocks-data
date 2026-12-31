@@ -4,7 +4,7 @@ import os
 import re
 from playwright.sync_api import sync_playwright
 
-BASE_SITE = "https://luse.co.zm"
+BASE_SITE = "https://www.luse.co.zm"
 MARKET_DATA_URL = BASE_SITE + "/trading/market-data/"
 JSON_PATH = "daily_market.json"
 DOCS_JSON_PATH = os.path.join("docs", "daily_market.json")
@@ -87,7 +87,7 @@ def main():
             pass
 
     table_rows = []
-    homepage_text = ""
+    all_text = ""
     sens_cards = []
 
     with sync_playwright() as p:
@@ -100,6 +100,7 @@ def main():
         try:
             page.goto(MARKET_DATA_URL, wait_until="domcontentloaded", timeout=45000)
             page.wait_for_timeout(6000)
+            all_text += "\n" + page.inner_text("body")
             for frame in [page] + list(page.frames):
                 try:
                     rows = frame.evaluate("""() => {
@@ -120,10 +121,10 @@ def main():
 
         page.goto(BASE_SITE + "/", wait_until="domcontentloaded", timeout=45000)
         page.wait_for_timeout(6000)
-        homepage_text = page.inner_text("body")
+        all_text += "\n" + page.inner_text("body")
         for frame in page.frames:
             try:
-                homepage_text += "\n" + frame.inner_text("body")
+                all_text += "\n" + frame.inner_text("body")
             except Exception:
                 pass
 
@@ -148,10 +149,11 @@ def main():
         }""")
         browser.close()
 
+    flat = re.sub(r"\s+", " ", all_text)
+
     if len(table_rows) < 5:
-        flat_hp = re.sub(r"\s+", " ", homepage_text)
         ignore = {"LUSE", "SENS", "ZMW", "USD", "VALUE", "CHANGE", "INDEX", "LASI", "OPEN", "HIGH", "LOW", "CLOSE", "VOLUME", "PRICE", "DATE", "HOME"}
-        for m in re.finditer(r"\b([A-Z]{3,10}(?:-[A-Z]{2,4}|\s+RE)?)\s+([0-9]+\.[0-9]{2})\s+([+-]?[0-9]+\.[0-9]{2})\b", flat_hp):
+        for m in re.finditer(r"\b([A-Z]{3,10}(?:-[A-Z]{2,4}|\s+RE)?)\s+([0-9]+\.[0-9]{2})\s+([+-]?[0-9]+\.[0-9]{2})\b", flat):
             tkr = m.group(1).strip()
             if tkr in ignore or any(w in ignore for w in tkr.split()):
                 continue
@@ -170,7 +172,6 @@ def main():
         ticker = cells[0].strip()
         if not ticker or ticker.lower() == "security":
             continue
-        isin = cells[1].strip()
         price = parse_num(cells[2])
         chg_val = parse_num(cells[3])
         trades_str = cells[4].strip() if len(cells) > 4 and cells[4].strip() not in {"", "-"} else "0"
@@ -218,7 +219,7 @@ def main():
             "history": history,
         })
 
-    flat = re.sub(r"\s+", " ", homepage_text)
+    # Flexible LASI extraction across both pages and iframes
     lasi_m = re.search(
         r"LASI\s*(?:([0-9]{2}/[0-9]{2}/[0-9]{4})\s*)?(?:Current Value|Index Value|Value)?\s*([0-9]{2},[0-9]{3}\.[0-9]{2})\s*(?:Change\s*([+-]?[0-9,]+\.[0-9]{2})\s*)?(?:%?\s*Change\s*([+-]?[0-9]+\.[0-9]{2}))?",
         flat,
@@ -231,9 +232,11 @@ def main():
             "change": lasi_m.group(3) or prev_lasi.get("change", "0.00"),
             "percent": lasi_m.group(4) or prev_lasi.get("percent", "0.00"),
         }
-        print(f"Scraped live LASI: {lasi_data['value']} ({lasi_data['percent']}%)")
+        print("Scraped live LASI:", lasi_data)
     else:
-        print("LASI pattern not matched in text; keeping last valid LASI:", prev_lasi)
+        lasi_idx = flat.upper().find("LASI")
+        if lasi_idx != -1:
+            print("LASI context found:", flat[lasi_idx:lasi_idx + 140])
         lasi_data = prev_lasi
 
     actions = []
