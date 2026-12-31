@@ -73,9 +73,12 @@ def parse_num(val_str):
 def main():
     prev_history = {}
     prev_summaries = {}
+    prev_lasi = {"date": "", "value": "", "change": "0.00", "percent": "0.00"}
     if os.path.exists(JSON_PATH):
         try:
             old = json.load(open(JSON_PATH, "r", encoding="utf-8"))
+            if isinstance(old.get("lasi"), dict):
+                prev_lasi = old["lasi"]
             for s in old.get("stocks", []):
                 prev_history[s["ticker"]] = list(s.get("history", []))
                 if s.get("summary"):
@@ -217,15 +220,21 @@ def main():
 
     flat = re.sub(r"\s+", " ", homepage_text)
     lasi_m = re.search(
-        r"LASI\s+([0-9]{2}/[0-9]{2}/[0-9]{4})\s+Current Value\s+([0-9,]+\.[0-9]{2})\s+Change\s+([+-]?[0-9,]+\.[0-9]{2})\s+% Change\s+([+-]?[0-9]+\.[0-9]{2})",
+        r"LASI\s*(?:([0-9]{2}/[0-9]{2}/[0-9]{4})\s*)?(?:Current Value|Index Value|Value)?\s*([0-9]{2},[0-9]{3}\.[0-9]{2})\s*(?:Change\s*([+-]?[0-9,]+\.[0-9]{2})\s*)?(?:%?\s*Change\s*([+-]?[0-9]+\.[0-9]{2}))?",
         flat,
+        re.I,
     )
-    lasi_data = {
-        "date": lasi_m.group(1) if lasi_m else "",
-        "value": lasi_m.group(2) if lasi_m else "25,153.28",
-        "change": lasi_m.group(3) if lasi_m else "0.00",
-        "percent": lasi_m.group(4) if lasi_m else "-0.11",
-    }
+    if lasi_m:
+        lasi_data = {
+            "date": lasi_m.group(1) or prev_lasi.get("date", ""),
+            "value": lasi_m.group(2),
+            "change": lasi_m.group(3) or prev_lasi.get("change", "0.00"),
+            "percent": lasi_m.group(4) or prev_lasi.get("percent", "0.00"),
+        }
+        print(f"Scraped live LASI: {lasi_data['value']} ({lasi_data['percent']}%)")
+    else:
+        print("LASI pattern not matched in text; keeping last valid LASI:", prev_lasi)
+        lasi_data = prev_lasi
 
     actions = []
     seen = set()
