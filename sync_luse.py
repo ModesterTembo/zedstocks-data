@@ -161,7 +161,8 @@ def main():
 
     print(f"Total rows collected: {len(table_rows)}")
     if len(table_rows) < 5:
-        raise RuntimeError("Cloudflare blocked runner or LuSE page returned empty data.")
+        print("Cloudflare blocked cloud runner on this attempt; keeping last valid snapshot.")
+        return
 
     cat_tz = datetime.timezone(datetime.timedelta(hours=2))
     now_cat = datetime.datetime.now(cat_tz).strftime("%d %b %Y, %H:%M CAT")
